@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:46:10.263932+00:00",
+  "generated_at": "2026-11-29T08:27:19.446703+00:00",
   "dims": [
     {
       "id": "d1",
@@ -383,7 +383,7 @@
     {
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "github",
-      "stars": 70,
+      "stars": 71,
       "open_issues": 169,
       "open_prs": 79,
       "total": 87.8,
@@ -4042,8 +4042,8 @@
       "repo": "huaweicloud/devspace-devbridge",
       "platform": "github",
       "stars": 12,
-      "open_issues": 21,
-      "open_prs": 11,
+      "open_issues": 29,
+      "open_prs": 13,
       "total": 55.7,
       "grade": "一般",
       "dims": {
@@ -4633,7 +4633,7 @@
       "platform": "github",
       "stars": 86,
       "open_issues": 0,
-      "open_prs": 1,
+      "open_prs": 2,
       "total": 51.2,
       "grade": "一般",
       "dims": {
@@ -19618,7 +19618,7 @@
       "repo": "huaweicloud/devspace-devbridge",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 21,
+      "open_issues": 29,
       "open_prs": 0,
       "total": 14.3,
       "grade": "不足",
@@ -31970,9 +31970,9 @@
       "title": "存在积压 PR（>30 天未合并）",
       "count": 28,
       "items": [
+        "huaweicloud/huaweicloud-devkit",
         "huaweicloud/agentarts-sdk-python",
         "huaweicloud/huaweicloud-iot-device-sdk-java",
-        "huaweicloud/huaweicloud-devkit",
         "huaweicloud/spring-cloud-huawei",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/devspace-devbridge",
@@ -32273,7 +32273,7 @@
     }
   ],
   "gap": {
-    "generated_at": "2026-11-28T08:46:10.263932+00:00",
+    "generated_at": "2026-11-29T08:27:19.446703+00:00",
     "rows": [
       {
         "name": "许可证",
