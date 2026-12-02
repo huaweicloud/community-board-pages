@@ -1,86 +1,86 @@
 {
-  "generated_at": "2026-12-01T17:09:35.956075+00:00",
+  "generated_at": "2026-12-02T22:32:41.524985+00:00",
   "global": {
     "total": 1645,
-    "open": 760,
-    "closed": 885,
+    "open": 762,
+    "closed": 883,
     "repos_with_issues": 70,
     "needs_triage": 0,
-    "unassigned": 234,
-    "sla_breach": 754,
+    "unassigned": 235,
+    "sla_breach": 755,
     "sla_warning": 2,
     "good_first": 0,
     "help_wanted": 0,
-    "created_7d": 24,
+    "created_7d": 25,
     "closed_7d": 8,
     "created_30d": 96,
-    "closed_30d": 46,
-    "median_age_days": 196.5,
+    "closed_30d": 44,
+    "median_age_days": 197.8,
     "by_type": {
-      "bug": 556,
+      "bug": 558,
       "feature": 214,
       "documentation": 54,
       "question": 42,
-      "other": 779
+      "other": 777
     },
     "by_priority": {
       "critical": 59,
       "high": 76,
-      "medium": 163,
+      "medium": 164,
       "low": 32,
-      "unknown": 430
+      "unknown": 431
     }
   },
   "by_platform": {
     "github": {
-      "total": 1124,
-      "open": 263,
-      "closed": 861,
+      "total": 1123,
+      "open": 264,
+      "closed": 859,
       "repos_with_issues": 67,
       "needs_triage": 0,
       "unassigned": 159,
-      "sla_breach": 257,
+      "sla_breach": 258,
       "sla_warning": 2,
       "good_first": 0,
       "help_wanted": 0,
       "created_7d": 12,
       "closed_7d": 8,
       "created_30d": 74,
-      "closed_30d": 46,
-      "median_age_days": 60.8,
+      "closed_30d": 44,
+      "median_age_days": 62.1,
       "by_type": {
-        "bug": 540,
+        "bug": 541,
         "feature": 182,
         "documentation": 44,
         "question": 39,
-        "other": 319
+        "other": 317
       },
       "by_priority": {
         "critical": 59,
         "high": 73,
         "medium": 99,
         "low": 26,
-        "unknown": 6
+        "unknown": 7
       }
     },
     "gitcode": {
-      "total": 521,
-      "open": 497,
+      "total": 522,
+      "open": 498,
       "closed": 24,
       "repos_with_issues": 8,
       "needs_triage": 0,
-      "unassigned": 75,
+      "unassigned": 76,
       "sla_breach": 497,
       "sla_warning": 0,
       "good_first": 0,
       "help_wanted": 0,
-      "created_7d": 12,
+      "created_7d": 13,
       "closed_7d": 0,
       "created_30d": 22,
       "closed_30d": 0,
-      "median_age_days": 197.6,
+      "median_age_days": 198.8,
       "by_type": {
-        "bug": 16,
+        "bug": 17,
         "feature": 32,
         "documentation": 10,
         "question": 3,
@@ -89,7 +89,7 @@
       "by_priority": {
         "critical": 0,
         "high": 3,
-        "medium": 64,
+        "medium": 65,
         "low": 6,
         "unknown": 424
       }
