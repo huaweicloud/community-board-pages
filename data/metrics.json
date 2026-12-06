@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:53:42.315638+00:00",
+  "generated_at": "2026-12-06T08:39:44.510107+00:00",
   "global": {
     "total": 1650,
     "open": 768,
@@ -7,28 +7,28 @@
     "repos_with_issues": 69,
     "needs_triage": 0,
     "unassigned": 240,
-    "sla_breach": 760,
-    "sla_warning": 5,
+    "sla_breach": 765,
+    "sla_warning": 1,
     "good_first": 0,
     "help_wanted": 0,
-    "created_7d": 28,
+    "created_7d": 20,
     "closed_7d": 5,
-    "created_30d": 91,
+    "created_30d": 87,
     "closed_30d": 44,
-    "median_age_days": 200.2,
+    "median_age_days": 201.2,
     "by_type": {
-      "bug": 562,
+      "bug": 563,
       "feature": 215,
       "documentation": 54,
       "question": 42,
-      "other": 777
+      "other": 776
     },
     "by_priority": {
       "critical": 59,
       "high": 76,
-      "medium": 166,
+      "medium": 167,
       "low": 35,
-      "unknown": 432
+      "unknown": 431
     }
   },
   "by_platform": {
@@ -39,28 +39,28 @@
       "repos_with_issues": 66,
       "needs_triage": 0,
       "unassigned": 163,
-      "sla_breach": 262,
-      "sla_warning": 5,
+      "sla_breach": 266,
+      "sla_warning": 1,
       "good_first": 0,
       "help_wanted": 0,
-      "created_7d": 14,
+      "created_7d": 11,
       "closed_7d": 5,
-      "created_30d": 70,
+      "created_30d": 67,
       "closed_30d": 44,
-      "median_age_days": 61.5,
+      "median_age_days": 62.5,
       "by_type": {
-        "bug": 545,
+        "bug": 546,
         "feature": 182,
         "documentation": 44,
         "question": 39,
-        "other": 317
+        "other": 316
       },
       "by_priority": {
         "critical": 59,
         "high": 73,
-        "medium": 100,
+        "medium": 101,
         "low": 29,
-        "unknown": 8
+        "unknown": 7
       }
     },
     "gitcode": {
@@ -70,15 +70,15 @@
       "repos_with_issues": 8,
       "needs_triage": 0,
       "unassigned": 77,
-      "sla_breach": 498,
+      "sla_breach": 499,
       "sla_warning": 0,
       "good_first": 0,
       "help_wanted": 0,
-      "created_7d": 14,
+      "created_7d": 9,
       "closed_7d": 0,
-      "created_30d": 21,
+      "created_30d": 20,
       "closed_30d": 0,
-      "median_age_days": 201.2,
+      "median_age_days": 202.2,
       "by_type": {
         "bug": 17,
         "feature": 33,
