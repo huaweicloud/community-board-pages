@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-09T12:29:07.957395+00:00",
+  "generated_at": "2026-12-10T15:11:25.409983+00:00",
   "window_days": 90,
   "days": [
-    {
-      "date": "2026-09-11",
-      "created": 5,
-      "closed": 14,
-      "open_cum": 1067,
-      "github_created": 5,
-      "gitcode_created": 0
-    },
     {
       "date": "2026-09-12",
       "created": 11,
       "closed": 8,
-      "open_cum": 1070,
+      "open_cum": 1065,
       "github_created": 11,
       "gitcode_created": 0
     },
@@ -22,7 +14,7 @@
       "date": "2026-09-13",
       "created": 4,
       "closed": 0,
-      "open_cum": 1074,
+      "open_cum": 1069,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -30,7 +22,7 @@
       "date": "2026-09-14",
       "created": 16,
       "closed": 544,
-      "open_cum": 546,
+      "open_cum": 541,
       "github_created": 16,
       "gitcode_created": 0
     },
@@ -38,7 +30,7 @@
       "date": "2026-09-15",
       "created": 14,
       "closed": 5,
-      "open_cum": 555,
+      "open_cum": 550,
       "github_created": 14,
       "gitcode_created": 0
     },
@@ -46,7 +38,7 @@
       "date": "2026-09-16",
       "created": 8,
       "closed": 6,
-      "open_cum": 557,
+      "open_cum": 552,
       "github_created": 8,
       "gitcode_created": 0
     },
@@ -54,7 +46,7 @@
       "date": "2026-09-17",
       "created": 8,
       "closed": 5,
-      "open_cum": 560,
+      "open_cum": 555,
       "github_created": 8,
       "gitcode_created": 0
     },
@@ -62,7 +54,7 @@
       "date": "2026-09-18",
       "created": 8,
       "closed": 0,
-      "open_cum": 568,
+      "open_cum": 563,
       "github_created": 8,
       "gitcode_created": 0
     },
@@ -70,7 +62,7 @@
       "date": "2026-09-19",
       "created": 5,
       "closed": 0,
-      "open_cum": 573,
+      "open_cum": 568,
       "github_created": 5,
       "gitcode_created": 0
     },
@@ -78,7 +70,7 @@
       "date": "2026-09-20",
       "created": 10,
       "closed": 1,
-      "open_cum": 582,
+      "open_cum": 577,
       "github_created": 10,
       "gitcode_created": 0
     },
@@ -86,7 +78,7 @@
       "date": "2026-09-21",
       "created": 16,
       "closed": 3,
-      "open_cum": 595,
+      "open_cum": 590,
       "github_created": 16,
       "gitcode_created": 0
     },
@@ -94,7 +86,7 @@
       "date": "2026-09-22",
       "created": 4,
       "closed": 4,
-      "open_cum": 595,
+      "open_cum": 590,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -102,7 +94,7 @@
       "date": "2026-09-23",
       "created": 3,
       "closed": 2,
-      "open_cum": 596,
+      "open_cum": 591,
       "github_created": 3,
       "gitcode_created": 0
     },
@@ -110,7 +102,7 @@
       "date": "2026-09-24",
       "created": 4,
       "closed": 3,
-      "open_cum": 597,
+      "open_cum": 592,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -118,7 +110,7 @@
       "date": "2026-09-25",
       "created": 1,
       "closed": 0,
-      "open_cum": 598,
+      "open_cum": 593,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -126,7 +118,7 @@
       "date": "2026-09-26",
       "created": 2,
       "closed": 0,
-      "open_cum": 600,
+      "open_cum": 595,
       "github_created": 1,
       "gitcode_created": 1
     },
@@ -134,7 +126,7 @@
       "date": "2026-09-27",
       "created": 1,
       "closed": 0,
-      "open_cum": 601,
+      "open_cum": 596,
       "github_created": 0,
       "gitcode_created": 1
     },
@@ -142,7 +134,7 @@
       "date": "2026-09-28",
       "created": 1,
       "closed": 5,
-      "open_cum": 597,
+      "open_cum": 592,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -150,7 +142,7 @@
       "date": "2026-09-29",
       "created": 4,
       "closed": 4,
-      "open_cum": 597,
+      "open_cum": 592,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -158,7 +150,7 @@
       "date": "2026-09-30",
       "created": 7,
       "closed": 1,
-      "open_cum": 603,
+      "open_cum": 598,
       "github_created": 7,
       "gitcode_created": 0
     },
@@ -166,7 +158,7 @@
       "date": "2026-10-01",
       "created": 3,
       "closed": 0,
-      "open_cum": 606,
+      "open_cum": 601,
       "github_created": 3,
       "gitcode_created": 0
     },
@@ -174,7 +166,7 @@
       "date": "2026-10-02",
       "created": 13,
       "closed": 0,
-      "open_cum": 619,
+      "open_cum": 614,
       "github_created": 0,
       "gitcode_created": 13
     },
@@ -182,7 +174,7 @@
       "date": "2026-10-03",
       "created": 2,
       "closed": 0,
-      "open_cum": 621,
+      "open_cum": 616,
       "github_created": 0,
       "gitcode_created": 2
     },
@@ -190,7 +182,7 @@
       "date": "2026-10-04",
       "created": 3,
       "closed": 0,
-      "open_cum": 624,
+      "open_cum": 619,
       "github_created": 3,
       "gitcode_created": 0
     },
@@ -198,7 +190,7 @@
       "date": "2026-10-05",
       "created": 3,
       "closed": 2,
-      "open_cum": 625,
+      "open_cum": 620,
       "github_created": 3,
       "gitcode_created": 0
     },
@@ -206,7 +198,7 @@
       "date": "2026-10-06",
       "created": 4,
       "closed": 1,
-      "open_cum": 628,
+      "open_cum": 623,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -214,7 +206,7 @@
       "date": "2026-10-07",
       "created": 1,
       "closed": 1,
-      "open_cum": 628,
+      "open_cum": 623,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -222,7 +214,7 @@
       "date": "2026-10-08",
       "created": 4,
       "closed": 0,
-      "open_cum": 632,
+      "open_cum": 627,
       "github_created": 3,
       "gitcode_created": 1
     },
@@ -230,7 +222,7 @@
       "date": "2026-10-09",
       "created": 6,
       "closed": 1,
-      "open_cum": 637,
+      "open_cum": 632,
       "github_created": 6,
       "gitcode_created": 0
     },
@@ -238,7 +230,7 @@
       "date": "2026-10-10",
       "created": 3,
       "closed": 2,
-      "open_cum": 638,
+      "open_cum": 633,
       "github_created": 1,
       "gitcode_created": 2
     },
@@ -246,7 +238,7 @@
       "date": "2026-10-11",
       "created": 2,
       "closed": 0,
-      "open_cum": 640,
+      "open_cum": 635,
       "github_created": 2,
       "gitcode_created": 0
     },
@@ -254,7 +246,7 @@
       "date": "2026-10-12",
       "created": 6,
       "closed": 3,
-      "open_cum": 643,
+      "open_cum": 638,
       "github_created": 5,
       "gitcode_created": 1
     },
@@ -262,7 +254,7 @@
       "date": "2026-10-13",
       "created": 9,
       "closed": 2,
-      "open_cum": 650,
+      "open_cum": 645,
       "github_created": 9,
       "gitcode_created": 0
     },
@@ -270,7 +262,7 @@
       "date": "2026-10-14",
       "created": 3,
       "closed": 1,
-      "open_cum": 652,
+      "open_cum": 647,
       "github_created": 3,
       "gitcode_created": 0
     },
@@ -278,7 +270,7 @@
       "date": "2026-10-15",
       "created": 12,
       "closed": 2,
-      "open_cum": 662,
+      "open_cum": 657,
       "github_created": 12,
       "gitcode_created": 0
     },
@@ -286,7 +278,7 @@
       "date": "2026-10-16",
       "created": 12,
       "closed": 8,
-      "open_cum": 666,
+      "open_cum": 661,
       "github_created": 11,
       "gitcode_created": 1
     },
@@ -294,7 +286,7 @@
       "date": "2026-10-17",
       "created": 3,
       "closed": 0,
-      "open_cum": 669,
+      "open_cum": 664,
       "github_created": 2,
       "gitcode_created": 1
     },
@@ -302,7 +294,7 @@
       "date": "2026-10-18",
       "created": 4,
       "closed": 2,
-      "open_cum": 671,
+      "open_cum": 666,
       "github_created": 2,
       "gitcode_created": 2
     },
@@ -310,7 +302,7 @@
       "date": "2026-10-19",
       "created": 5,
       "closed": 4,
-      "open_cum": 672,
+      "open_cum": 667,
       "github_created": 3,
       "gitcode_created": 2
     },
@@ -318,7 +310,7 @@
       "date": "2026-10-20",
       "created": 11,
       "closed": 5,
-      "open_cum": 678,
+      "open_cum": 673,
       "github_created": 11,
       "gitcode_created": 0
     },
@@ -326,7 +318,7 @@
       "date": "2026-10-21",
       "created": 8,
       "closed": 1,
-      "open_cum": 685,
+      "open_cum": 680,
       "github_created": 4,
       "gitcode_created": 4
     },
@@ -334,7 +326,7 @@
       "date": "2026-10-22",
       "created": 18,
       "closed": 6,
-      "open_cum": 697,
+      "open_cum": 692,
       "github_created": 13,
       "gitcode_created": 5
     },
@@ -342,7 +334,7 @@
       "date": "2026-10-23",
       "created": 5,
       "closed": 7,
-      "open_cum": 695,
+      "open_cum": 690,
       "github_created": 4,
       "gitcode_created": 1
     },
@@ -350,7 +342,7 @@
       "date": "2026-10-24",
       "created": 1,
       "closed": 0,
-      "open_cum": 696,
+      "open_cum": 691,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -358,7 +350,7 @@
       "date": "2026-10-25",
       "created": 0,
       "closed": 0,
-      "open_cum": 696,
+      "open_cum": 691,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -366,7 +358,7 @@
       "date": "2026-10-26",
       "created": 5,
       "closed": 2,
-      "open_cum": 699,
+      "open_cum": 694,
       "github_created": 3,
       "gitcode_created": 2
     },
@@ -374,7 +366,7 @@
       "date": "2026-10-27",
       "created": 5,
       "closed": 1,
-      "open_cum": 703,
+      "open_cum": 698,
       "github_created": 5,
       "gitcode_created": 0
     },
@@ -382,7 +374,7 @@
       "date": "2026-10-28",
       "created": 7,
       "closed": 2,
-      "open_cum": 708,
+      "open_cum": 703,
       "github_created": 4,
       "gitcode_created": 3
     },
@@ -390,7 +382,7 @@
       "date": "2026-10-29",
       "created": 2,
       "closed": 0,
-      "open_cum": 710,
+      "open_cum": 705,
       "github_created": 1,
       "gitcode_created": 1
     },
@@ -398,7 +390,7 @@
       "date": "2026-10-30",
       "created": 8,
       "closed": 0,
-      "open_cum": 718,
+      "open_cum": 713,
       "github_created": 7,
       "gitcode_created": 1
     },
@@ -406,7 +398,7 @@
       "date": "2026-10-31",
       "created": 6,
       "closed": 0,
-      "open_cum": 724,
+      "open_cum": 719,
       "github_created": 3,
       "gitcode_created": 3
     },
@@ -414,7 +406,7 @@
       "date": "2026-11-01",
       "created": 12,
       "closed": 2,
-      "open_cum": 734,
+      "open_cum": 729,
       "github_created": 9,
       "gitcode_created": 3
     },
@@ -422,7 +414,7 @@
       "date": "2026-11-02",
       "created": 2,
       "closed": 2,
-      "open_cum": 734,
+      "open_cum": 729,
       "github_created": 1,
       "gitcode_created": 1
     },
@@ -430,7 +422,7 @@
       "date": "2026-11-03",
       "created": 1,
       "closed": 0,
-      "open_cum": 735,
+      "open_cum": 730,
       "github_created": 0,
       "gitcode_created": 1
     },
@@ -438,7 +430,7 @@
       "date": "2026-11-04",
       "created": 10,
       "closed": 2,
-      "open_cum": 743,
+      "open_cum": 738,
       "github_created": 9,
       "gitcode_created": 1
     },
@@ -446,7 +438,7 @@
       "date": "2026-11-05",
       "created": 2,
       "closed": 0,
-      "open_cum": 745,
+      "open_cum": 740,
       "github_created": 2,
       "gitcode_created": 0
     },
@@ -454,7 +446,7 @@
       "date": "2026-11-06",
       "created": 8,
       "closed": 0,
-      "open_cum": 753,
+      "open_cum": 748,
       "github_created": 5,
       "gitcode_created": 3
     },
@@ -462,7 +454,7 @@
       "date": "2026-11-07",
       "created": 2,
       "closed": 0,
-      "open_cum": 755,
+      "open_cum": 750,
       "github_created": 1,
       "gitcode_created": 1
     },
@@ -470,7 +462,7 @@
       "date": "2026-11-08",
       "created": 0,
       "closed": 0,
-      "open_cum": 755,
+      "open_cum": 750,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -478,7 +470,7 @@
       "date": "2026-11-09",
       "created": 2,
       "closed": 1,
-      "open_cum": 756,
+      "open_cum": 751,
       "github_created": 1,
       "gitcode_created": 1
     },
@@ -486,7 +478,7 @@
       "date": "2026-11-10",
       "created": 1,
       "closed": 2,
-      "open_cum": 755,
+      "open_cum": 750,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -494,7 +486,7 @@
       "date": "2026-11-11",
       "created": 4,
       "closed": 0,
-      "open_cum": 759,
+      "open_cum": 754,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -502,7 +494,7 @@
       "date": "2026-11-12",
       "created": 4,
       "closed": 0,
-      "open_cum": 763,
+      "open_cum": 758,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -510,7 +502,7 @@
       "date": "2026-11-13",
       "created": 1,
       "closed": 1,
-      "open_cum": 763,
+      "open_cum": 758,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -518,7 +510,7 @@
       "date": "2026-11-14",
       "created": 0,
       "closed": 0,
-      "open_cum": 763,
+      "open_cum": 758,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -526,7 +518,7 @@
       "date": "2026-11-15",
       "created": 4,
       "closed": 0,
-      "open_cum": 767,
+      "open_cum": 762,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -534,7 +526,7 @@
       "date": "2026-11-16",
       "created": 7,
       "closed": 2,
-      "open_cum": 772,
+      "open_cum": 767,
       "github_created": 7,
       "gitcode_created": 0
     },
@@ -542,7 +534,7 @@
       "date": "2026-11-17",
       "created": 11,
       "closed": 14,
-      "open_cum": 769,
+      "open_cum": 764,
       "github_created": 11,
       "gitcode_created": 0
     },
@@ -550,7 +542,7 @@
       "date": "2026-11-18",
       "created": 4,
       "closed": 6,
-      "open_cum": 767,
+      "open_cum": 762,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -558,7 +550,7 @@
       "date": "2026-11-19",
       "created": 4,
       "closed": 3,
-      "open_cum": 768,
+      "open_cum": 763,
       "github_created": 3,
       "gitcode_created": 1
     },
@@ -566,7 +558,7 @@
       "date": "2026-11-20",
       "created": 0,
       "closed": 1,
-      "open_cum": 767,
+      "open_cum": 762,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -574,7 +566,7 @@
       "date": "2026-11-21",
       "created": 0,
       "closed": 0,
-      "open_cum": 767,
+      "open_cum": 762,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -582,7 +574,7 @@
       "date": "2026-11-22",
       "created": 0,
       "closed": 0,
-      "open_cum": 767,
+      "open_cum": 762,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -590,7 +582,7 @@
       "date": "2026-11-23",
       "created": 5,
       "closed": 4,
-      "open_cum": 768,
+      "open_cum": 763,
       "github_created": 4,
       "gitcode_created": 1
     },
@@ -598,7 +590,7 @@
       "date": "2026-11-24",
       "created": 0,
       "closed": 0,
-      "open_cum": 768,
+      "open_cum": 763,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -606,7 +598,7 @@
       "date": "2026-11-25",
       "created": 1,
       "closed": 0,
-      "open_cum": 769,
+      "open_cum": 764,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -614,7 +606,7 @@
       "date": "2026-11-26",
       "created": 0,
       "closed": 0,
-      "open_cum": 769,
+      "open_cum": 764,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -622,7 +614,7 @@
       "date": "2026-11-27",
       "created": 4,
       "closed": 5,
-      "open_cum": 768,
+      "open_cum": 763,
       "github_created": 4,
       "gitcode_created": 0
     },
@@ -630,7 +622,7 @@
       "date": "2026-11-28",
       "created": 5,
       "closed": 0,
-      "open_cum": 773,
+      "open_cum": 768,
       "github_created": 3,
       "gitcode_created": 2
     },
@@ -638,7 +630,7 @@
       "date": "2026-11-29",
       "created": 7,
       "closed": 0,
-      "open_cum": 780,
+      "open_cum": 775,
       "github_created": 1,
       "gitcode_created": 6
     },
@@ -646,7 +638,7 @@
       "date": "2026-11-30",
       "created": 6,
       "closed": 2,
-      "open_cum": 784,
+      "open_cum": 779,
       "github_created": 2,
       "gitcode_created": 4
     },
@@ -654,7 +646,7 @@
       "date": "2026-12-01",
       "created": 1,
       "closed": 1,
-      "open_cum": 784,
+      "open_cum": 779,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -662,7 +654,7 @@
       "date": "2026-12-02",
       "created": 2,
       "closed": 0,
-      "open_cum": 786,
+      "open_cum": 781,
       "github_created": 1,
       "gitcode_created": 1
     },
@@ -670,7 +662,7 @@
       "date": "2026-12-03",
       "created": 6,
       "closed": 2,
-      "open_cum": 790,
+      "open_cum": 785,
       "github_created": 6,
       "gitcode_created": 0
     },
@@ -678,7 +670,7 @@
       "date": "2026-12-04",
       "created": 1,
       "closed": 0,
-      "open_cum": 791,
+      "open_cum": 786,
       "github_created": 1,
       "gitcode_created": 0
     },
@@ -686,7 +678,7 @@
       "date": "2026-12-05",
       "created": 1,
       "closed": 0,
-      "open_cum": 792,
+      "open_cum": 787,
       "github_created": 0,
       "gitcode_created": 1
     },
@@ -694,7 +686,7 @@
       "date": "2026-12-06",
       "created": 0,
       "closed": 0,
-      "open_cum": 792,
+      "open_cum": 787,
       "github_created": 0,
       "gitcode_created": 0
     },
@@ -702,7 +694,7 @@
       "date": "2026-12-07",
       "created": 2,
       "closed": 18,
-      "open_cum": 776,
+      "open_cum": 771,
       "github_created": 2,
       "gitcode_created": 0
     },
@@ -710,16 +702,24 @@
       "date": "2026-12-08",
       "created": 5,
       "closed": 2,
-      "open_cum": 779,
+      "open_cum": 774,
       "github_created": 2,
       "gitcode_created": 3
     },
     {
       "date": "2026-12-09",
-      "created": 4,
+      "created": 5,
       "closed": 1,
-      "open_cum": 782,
-      "github_created": 4,
+      "open_cum": 778,
+      "github_created": 5,
+      "gitcode_created": 0
+    },
+    {
+      "date": "2026-12-10",
+      "created": 7,
+      "closed": 1,
+      "open_cum": 784,
+      "github_created": 7,
       "gitcode_created": 0
     }
   ]
