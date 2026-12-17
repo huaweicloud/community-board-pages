@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:10:57.653205+00:00",
+  "generated_at": "2026-12-17T06:59:27.836462+00:00",
   "dims": [
     {
       "id": "d1",
@@ -503,7 +503,7 @@
       "platform": "github",
       "stars": 72,
       "open_issues": 172,
-      "open_prs": 73,
+      "open_prs": 72,
       "total": 90.3,
       "grade": "优秀",
       "dims": {
@@ -738,7 +738,7 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "github",
       "stars": 0,
-      "open_issues": 1,
+      "open_issues": 2,
       "open_prs": 2,
       "total": 84.5,
       "grade": "优秀",
@@ -3451,7 +3451,7 @@
     {
       "repo": "huaweicloud/huaweicloud-sdk-java-v3",
       "platform": "github",
-      "stars": 141,
+      "stars": 140,
       "open_issues": 2,
       "open_prs": 0,
       "total": 60.9,
@@ -6401,7 +6401,7 @@
     {
       "repo": "huaweicloud/huaweicloud-sdk-php-v3",
       "platform": "github",
-      "stars": 18,
+      "stars": 19,
       "open_issues": 1,
       "open_prs": 0,
       "total": 46.8,
@@ -16786,7 +16786,7 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 1,
+      "open_issues": 2,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -30611,6 +30611,8 @@
       "title": "仓库缺少 SECURITY.md 安全策略",
       "count": 237,
       "items": [
+        "huaweicloud/huaweicloud-sdk-java-v3",
+        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-mrs-example",
         "huaweicloud/huaweicloud-sdk-cpp-v3",
         "huaweicloud/c2far_forecasting",
@@ -30620,7 +30622,6 @@
         "huaweicloud/elb-toa",
         "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
-        "huaweicloud/huaweicloud-sdk-java-v3",
         "huaweicloud/obsa-hdfs",
         "huaweicloud/terraform-provider-hcs",
         "huaweicloud/terraform-provider-huaweicloud",
@@ -30649,7 +30650,6 @@
         "huaweicloud/huaweicloud-lts-sdk-php",
         "huaweicloud/huaweicloud-lts-sdk-python",
         "huaweicloud/huaweicloud-csi-driver",
-        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-sdk-nodejs-v3",
         "huaweicloud/huaweicloud-lts-sdk-dotnet",
         "huaweicloud/huaweicloud-lts-sdk-cpp",
@@ -31090,6 +31090,8 @@
       "title": "缺少 CONTRIBUTING.md 贡献指南",
       "count": 237,
       "items": [
+        "huaweicloud/huaweicloud-sdk-java-v3",
+        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-mrs-example",
         "huaweicloud/huaweicloud-sdk-cpp-v3",
         "huaweicloud/c2far_forecasting",
@@ -31099,7 +31101,6 @@
         "huaweicloud/elb-toa",
         "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
-        "huaweicloud/huaweicloud-sdk-java-v3",
         "huaweicloud/obsa-hdfs",
         "huaweicloud/terraform-provider-hcs",
         "huaweicloud/terraform-provider-huaweicloud",
@@ -31126,7 +31127,6 @@
         "huaweicloud/huaweicloud-sdk-go-v3",
         "huaweicloud/huaweicloud-lts-sdk-php",
         "huaweicloud/huaweicloud-lts-sdk-python",
-        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-sdk-nodejs-v3",
         "huaweicloud/huaweicloud-lts-sdk-dotnet",
         "huaweicloud/huaweicloud-lts-sdk-cpp",
@@ -31335,6 +31335,8 @@
       "title": "缺少 CODE_OF_CONDUCT.md 行为准则",
       "count": 240,
       "items": [
+        "huaweicloud/huaweicloud-sdk-java-v3",
+        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-mrs-example",
         "huaweicloud/huaweicloud-sdk-cpp-v3",
         "huaweicloud/c2far_forecasting",
@@ -31344,7 +31346,6 @@
         "huaweicloud/elb-toa",
         "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
-        "huaweicloud/huaweicloud-sdk-java-v3",
         "huaweicloud/obsa-hdfs",
         "huaweicloud/terraform-provider-hcs",
         "huaweicloud/terraform-provider-huaweicloud",
@@ -31373,7 +31374,6 @@
         "huaweicloud/huaweicloud-lts-sdk-php",
         "huaweicloud/huaweicloud-lts-sdk-python",
         "huaweicloud/huaweicloud-csi-driver",
-        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-sdk-nodejs-v3",
         "huaweicloud/huaweicloud-lts-sdk-dotnet",
         "huaweicloud/huaweicloud-lts-sdk-cpp",
@@ -31757,6 +31757,7 @@
       "title": "仓库没有 CI/CD 工作流",
       "count": 202,
       "items": [
+        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-mrs-example",
         "huaweicloud/huaweicloud-sdk-cpp-v3",
         "huaweicloud/c2far_forecasting",
@@ -31778,7 +31779,6 @@
         "huaweicloud/HUAWEICloudPublicDataset",
         "huaweicloud/huaweicloud-lts-sdk-php",
         "huaweicloud/huaweicloud-lts-sdk-python",
-        "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-lts-sdk-dotnet",
         "huaweicloud/huaweicloud-lts-sdk-cpp",
         "huaweicloud/dws_ai_native",
@@ -32271,7 +32271,7 @@
     }
   ],
   "gap": {
-    "generated_at": "2026-12-16T12:10:57.653205+00:00",
+    "generated_at": "2026-12-17T06:59:27.836462+00:00",
     "rows": [
       {
         "name": "许可证",
