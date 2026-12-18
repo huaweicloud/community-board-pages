@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:59:27.836462+00:00",
+  "generated_at": "2026-12-18T06:23:04.570527+00:00",
   "dims": [
     {
       "id": "d1",
@@ -369,7 +369,7 @@
       "name": "许可证合规"
     },
     "d9": {
-      "score": 32.5,
+      "score": 32.6,
       "grade": "不足",
       "weight": 6,
       "name": "可观测性"
@@ -383,10 +383,10 @@
     {
       "repo": "huaweicloud/agentarts-sdk-js",
       "platform": "github",
-      "stars": 0,
+      "stars": 1,
       "open_issues": 0,
       "open_prs": 1,
-      "total": 91.2,
+      "total": 92.4,
       "grade": "优秀",
       "dims": {
         "d1": {
@@ -485,16 +485,16 @@
           "conclusion": "得分 100/100（优秀）。各项达标。"
         },
         "d9": {
-          "score": 80,
+          "score": 100,
           "grade": "优秀",
           "checks": {
             "近30天合并 PR": true,
             "关闭率≥70%": true,
             "有 CI": true,
-            "有 Stars": false,
+            "有 Stars": true,
             "社区文件≥2": true
           },
-          "conclusion": "得分 80/100（优秀）。不足：有 Stars。"
+          "conclusion": "得分 100/100（优秀）。各项达标。"
         }
       }
     },
@@ -502,7 +502,7 @@
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "github",
       "stars": 72,
-      "open_issues": 172,
+      "open_issues": 171,
       "open_prs": 72,
       "total": 90.3,
       "grade": "优秀",
@@ -738,8 +738,8 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "github",
       "stars": 0,
-      "open_issues": 2,
-      "open_prs": 2,
+      "open_issues": 1,
+      "open_prs": 0,
       "total": 84.5,
       "grade": "优秀",
       "dims": {
@@ -974,8 +974,8 @@
       "repo": "huaweicloud/devspace-devbox",
       "platform": "github",
       "stars": 1,
-      "open_issues": 12,
-      "open_prs": 6,
+      "open_issues": 4,
+      "open_prs": 5,
       "total": 82.1,
       "grade": "优秀",
       "dims": {
@@ -1092,7 +1092,7 @@
       "repo": "huaweicloud/huaweicloud-mcp",
       "platform": "github",
       "stars": 1,
-      "open_issues": 1,
+      "open_issues": 2,
       "open_prs": 2,
       "total": 78.1,
       "grade": "良好",
@@ -3098,7 +3098,7 @@
       "repo": "huaweicloud/agentarts-sdk-python",
       "platform": "github",
       "stars": 22,
-      "open_issues": 5,
+      "open_issues": 6,
       "open_prs": 9,
       "total": 62.5,
       "grade": "良好",
@@ -3571,7 +3571,7 @@
       "platform": "github",
       "stars": 165,
       "open_issues": 2,
-      "open_prs": 3,
+      "open_prs": 4,
       "total": 60.4,
       "grade": "良好",
       "dims": {
@@ -4159,8 +4159,8 @@
     {
       "repo": "huaweicloud/devspace-devbridge",
       "platform": "github",
-      "stars": 14,
-      "open_issues": 43,
+      "stars": 15,
+      "open_issues": 41,
       "open_prs": 15,
       "total": 55.7,
       "grade": "一般",
@@ -6874,7 +6874,7 @@
       "repo": "huaweicloud/ModelArts-Lab",
       "platform": "github",
       "stars": 1051,
-      "open_issues": 2,
+      "open_issues": 4,
       "open_prs": 2,
       "total": 46.3,
       "grade": "一般",
@@ -16786,7 +16786,7 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 2,
+      "open_issues": 1,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -17022,7 +17022,7 @@
       "repo": "huaweicloud/huaweicloud-mcp",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 1,
+      "open_issues": 2,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -17140,7 +17140,7 @@
       "repo": "huaweicloud/devspace-devbox",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 12,
+      "open_issues": 4,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -17258,7 +17258,7 @@
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 172,
+      "open_issues": 171,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -19618,7 +19618,7 @@
       "repo": "huaweicloud/devspace-devbridge",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 43,
+      "open_issues": 41,
       "open_prs": 0,
       "total": 14.3,
       "grade": "不足",
@@ -30611,6 +30611,7 @@
       "title": "仓库缺少 SECURITY.md 安全策略",
       "count": 237,
       "items": [
+        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-java-v3",
         "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-mrs-example",
@@ -30620,7 +30621,6 @@
         "huaweicloud/spring-cloud-huawei",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/elb-toa",
-        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
         "huaweicloud/obsa-hdfs",
         "huaweicloud/terraform-provider-hcs",
@@ -30856,13 +30856,14 @@
       "title": "仓库未开启分支保护",
       "count": 226,
       "items": [
+        "huaweicloud/agentarts-sdk-js",
+        "huaweicloud/devspace-devbridge",
         "huaweicloud/rds-supabase-fullstack",
         "huaweicloud/agentarts-adapter-js",
         "huaweicloud/c2far_forecasting",
         "huaweicloud/huaweicloud-skills",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/elb-toa",
-        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
         "huaweicloud/agentarts-instrumentation-python",
         "huaweicloud/.github",
@@ -30879,7 +30880,6 @@
         "huaweicloud/huaweicloud-iot-device-sdk-csharp",
         "huaweicloud/huaweicloud-iot-device-sdk-android",
         "huaweicloud/agentarts-instrumentation-js",
-        "huaweicloud/agentarts-sdk-js",
         "huaweicloud/agentarts-sdk-rust",
         "huaweicloud/huaweicloud-lts-sdk-go",
         "huaweicloud/ims-qemu-img",
@@ -31090,6 +31090,7 @@
       "title": "缺少 CONTRIBUTING.md 贡献指南",
       "count": 237,
       "items": [
+        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-java-v3",
         "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-mrs-example",
@@ -31099,7 +31100,6 @@
         "huaweicloud/spring-cloud-huawei",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/elb-toa",
-        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
         "huaweicloud/obsa-hdfs",
         "huaweicloud/terraform-provider-hcs",
@@ -31335,6 +31335,7 @@
       "title": "缺少 CODE_OF_CONDUCT.md 行为准则",
       "count": 240,
       "items": [
+        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-java-v3",
         "huaweicloud/huaweicloud-sdk-php-v3",
         "huaweicloud/huaweicloud-mrs-example",
@@ -31344,7 +31345,6 @@
         "huaweicloud/spring-cloud-huawei",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/elb-toa",
-        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
         "huaweicloud/obsa-hdfs",
         "huaweicloud/terraform-provider-hcs",
@@ -31967,10 +31967,10 @@
       "title": "存在积压 PR（>30 天未合并）",
       "count": 31,
       "items": [
+        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-devkit",
         "huaweicloud/spring-cloud-huawei",
         "huaweicloud/ModelArts-Lab",
-        "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-sdk-nodejs-obs",
         "huaweicloud/devspace-devbox",
         "huaweicloud/terraform-provider-huaweicloud",
@@ -32271,7 +32271,7 @@
     }
   ],
   "gap": {
-    "generated_at": "2026-12-17T06:59:27.836462+00:00",
+    "generated_at": "2026-12-18T06:23:04.570527+00:00",
     "rows": [
       {
         "name": "许可证",
@@ -32719,9 +32719,9 @@
       ]
     },
     "d9": {
-      "score": 32.5,
+      "score": 32.6,
       "grade": "不足",
-      "text": "均分 32.5/100，等级：不足。短板：近 30 天无合并 PR（140/155 缺失，90%）、社区文件 < 2（134/155 缺失，86%）、无 CI（102/155 缺失，66%）",
+      "text": "均分 32.6/100，等级：不足。短板：近 30 天无合并 PR（140/155 缺失，90%）、社区文件 < 2（134/155 缺失，86%）、无 CI（102/155 缺失，66%）",
       "facts": [
         {
           "label": "近 30 天无合并 PR",
