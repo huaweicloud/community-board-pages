@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-18T06:23:04.570527+00:00",
+  "generated_at": "2026-12-19T06:00:59.872573+00:00",
   "window_days": 90,
   "days": [
-    {
-      "date": "2026-09-20",
-      "created": 10,
-      "closed": 1,
-      "open_cum": 577,
-      "github_created": 10,
-      "gitcode_created": 0
-    },
     {
       "date": "2026-09-21",
       "created": 16,
@@ -708,18 +700,26 @@
     },
     {
       "date": "2026-12-17",
-      "created": 4,
+      "created": 2,
       "closed": 5,
-      "open_cum": 790,
-      "github_created": 4,
+      "open_cum": 788,
+      "github_created": 2,
       "gitcode_created": 0
     },
     {
       "date": "2026-12-18",
-      "created": 4,
-      "closed": 10,
-      "open_cum": 784,
-      "github_created": 4,
+      "created": 14,
+      "closed": 11,
+      "open_cum": 791,
+      "github_created": 14,
+      "gitcode_created": 0
+    },
+    {
+      "date": "2026-12-19",
+      "created": 1,
+      "closed": 0,
+      "open_cum": 792,
+      "github_created": 1,
       "gitcode_created": 0
     }
   ]

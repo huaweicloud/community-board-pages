@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:23:04.570527+00:00",
+  "generated_at": "2026-12-19T06:00:59.872573+00:00",
   "by_open": [
     {
       "repo": "huaweicloud/dstore",
@@ -9,18 +9,18 @@
       "needs_triage": 0,
       "sla_breach": 426,
       "good_first": 0,
-      "max_age_days": 269.5,
+      "max_age_days": 270.5,
       "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "github",
-      "total": 413,
+      "total": 414,
       "open": 171,
       "needs_triage": 0,
       "sla_breach": 170,
       "good_first": 0,
-      "max_age_days": 113.1,
+      "max_age_days": 114.1,
       "recent_created_30d": 15
     },
     {
@@ -29,9 +29,9 @@
       "total": 56,
       "open": 41,
       "needs_triage": 0,
-      "sla_breach": 40,
+      "sla_breach": 41,
       "good_first": 0,
-      "max_age_days": 88.2,
+      "max_age_days": 89.2,
       "recent_created_30d": 28
     },
     {
@@ -42,7 +42,7 @@
       "needs_triage": 0,
       "sla_breach": 41,
       "good_first": 0,
-      "max_age_days": 82.8,
+      "max_age_days": 83.8,
       "recent_created_30d": 6
     },
     {
@@ -53,19 +53,19 @@
       "needs_triage": 0,
       "sla_breach": 21,
       "good_first": 0,
-      "max_age_days": 115.6,
+      "max_age_days": 116.5,
       "recent_created_30d": 5
     },
     {
       "repo": "huaweicloud/agentarts-sdk-python",
       "platform": "github",
-      "total": 12,
-      "open": 6,
+      "total": 22,
+      "open": 16,
       "needs_triage": 0,
-      "sla_breach": 5,
+      "sla_breach": 6,
       "good_first": 0,
-      "max_age_days": 191.0,
-      "recent_created_30d": 4
+      "max_age_days": 192.0,
+      "recent_created_30d": 14
     },
     {
       "repo": "huaweicloud/aievspace-operation-guide",
@@ -75,7 +75,7 @@
       "needs_triage": 0,
       "sla_breach": 6,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 0
     },
     {
@@ -86,8 +86,8 @@
       "needs_triage": 0,
       "sla_breach": 5,
       "good_first": 0,
-      "max_age_days": 32.1,
-      "recent_created_30d": 3
+      "max_age_days": 33.1,
+      "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/huaweicloud-sdk-cpp-v3",
@@ -97,19 +97,8 @@
       "needs_triage": 0,
       "sla_breach": 5,
       "good_first": 0,
-      "max_age_days": 113.2,
+      "max_age_days": 114.2,
       "recent_created_30d": 0
-    },
-    {
-      "repo": "huaweicloud/ModelArts-Lab",
-      "platform": "github",
-      "total": 65,
-      "open": 4,
-      "needs_triage": 0,
-      "sla_breach": 2,
-      "good_first": 0,
-      "max_age_days": 75.5,
-      "recent_created_30d": 2
     },
     {
       "repo": "huaweicloud/devspace-devbox",
@@ -119,7 +108,7 @@
       "needs_triage": 0,
       "sla_breach": 4,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 11
     },
     {
@@ -130,7 +119,7 @@
       "needs_triage": 0,
       "sla_breach": 3,
       "good_first": 0,
-      "max_age_days": 128.2,
+      "max_age_days": 129.1,
       "recent_created_30d": 1
     },
     {
@@ -141,19 +130,8 @@
       "needs_triage": 0,
       "sla_breach": 3,
       "good_first": 0,
-      "max_age_days": 120.2,
+      "max_age_days": 121.1,
       "recent_created_30d": 0
-    },
-    {
-      "repo": "huaweicloud/huaweicloud-mcp",
-      "platform": "github",
-      "total": 2,
-      "open": 2,
-      "needs_triage": 0,
-      "sla_breach": 1,
-      "good_first": 0,
-      "max_age_days": 8.1,
-      "recent_created_30d": 2
     },
     {
       "repo": "huaweicloud/huaweicloud-csi-driver",
@@ -163,8 +141,19 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 35.8,
+      "max_age_days": 36.8,
       "recent_created_30d": 1
+    },
+    {
+      "repo": "huaweicloud/ModelArts-Lab",
+      "platform": "gitcode",
+      "total": 63,
+      "open": 2,
+      "needs_triage": 0,
+      "sla_breach": 2,
+      "good_first": 0,
+      "max_age_days": 76.4,
+      "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/aishell-dsh-plugins",
@@ -174,7 +163,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 0
     },
     {
@@ -185,7 +174,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 89.1,
+      "max_age_days": 90.1,
       "recent_created_30d": 0
     },
     {
@@ -196,7 +185,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 126.0,
+      "max_age_days": 127.0,
       "recent_created_30d": 0
     },
     {
@@ -207,8 +196,19 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 520.1,
+      "max_age_days": 521.0,
       "recent_created_30d": 0
+    },
+    {
+      "repo": "huaweicloud/agentarts-sdk-js",
+      "platform": "github",
+      "total": 9,
+      "open": 1,
+      "needs_triage": 0,
+      "sla_breach": 0,
+      "good_first": 0,
+      "max_age_days": 0.2,
+      "recent_created_30d": 9
     },
     {
       "repo": "huaweicloud/agentarts-adapter-js",
@@ -218,7 +218,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 25.1,
+      "max_age_days": 26.1,
       "recent_created_30d": 3
     },
     {
@@ -229,7 +229,18 @@
       "needs_triage": 0,
       "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 5.6,
+      "max_age_days": 6.6,
+      "recent_created_30d": 1
+    },
+    {
+      "repo": "huaweicloud/huaweicloud-mcp",
+      "platform": "github",
+      "total": 1,
+      "open": 1,
+      "needs_triage": 0,
+      "sla_breach": 1,
+      "good_first": 0,
+      "max_age_days": 9.1,
       "recent_created_30d": 1
     },
     {
@@ -240,7 +251,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 8.7,
+      "max_age_days": 9.7,
       "recent_created_30d": 1
     },
     {
@@ -251,7 +262,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 28.8,
+      "max_age_days": 29.7,
       "recent_created_30d": 1
     },
     {
@@ -262,7 +273,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 36.1,
+      "max_age_days": 37.1,
       "recent_created_30d": 0
     },
     {
@@ -273,7 +284,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 37.2,
+      "max_age_days": 38.2,
       "recent_created_30d": 0
     },
     {
@@ -284,7 +295,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 91.8,
+      "max_age_days": 92.8,
       "recent_created_30d": 0
     },
     {
@@ -295,7 +306,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 113.7,
+      "max_age_days": 114.7,
       "recent_created_30d": 0
     },
     {
@@ -306,7 +317,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 115.6,
+      "max_age_days": 116.5,
       "recent_created_30d": 0
     },
     {
@@ -317,7 +328,7 @@
       "needs_triage": 0,
       "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 123.1,
+      "max_age_days": 124.1,
       "recent_created_30d": 0
     },
     {
@@ -328,7 +339,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 124.1,
+      "max_age_days": 125.1,
       "recent_created_30d": 0
     },
     {
@@ -339,19 +350,8 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 126.0,
+      "max_age_days": 126.9,
       "recent_created_30d": 0
-    },
-    {
-      "repo": "huaweicloud/agentarts-sdk-js",
-      "platform": "github",
-      "total": 8,
-      "open": 0,
-      "needs_triage": 0,
-      "sla_breach": 0,
-      "good_first": 0,
-      "max_age_days": 0,
-      "recent_created_30d": 8
     },
     {
       "repo": "huaweicloud/repository-requests",
@@ -362,7 +362,7 @@
       "sla_breach": 0,
       "good_first": 0,
       "max_age_days": 0,
-      "recent_created_30d": 6
+      "recent_created_30d": 1
     },
     {
       "repo": "huaweicloud/huaweicloud-sdk-nodejs-v3",
@@ -770,19 +770,30 @@
       "needs_triage": 0,
       "sla_breach": 426,
       "good_first": 0,
-      "max_age_days": 269.5,
+      "max_age_days": 270.5,
       "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "github",
-      "total": 413,
+      "total": 414,
       "open": 171,
       "needs_triage": 0,
       "sla_breach": 170,
       "good_first": 0,
-      "max_age_days": 113.1,
+      "max_age_days": 114.1,
       "recent_created_30d": 15
+    },
+    {
+      "repo": "huaweicloud/devspace-devbridge",
+      "platform": "github",
+      "total": 56,
+      "open": 41,
+      "needs_triage": 0,
+      "sla_breach": 41,
+      "good_first": 0,
+      "max_age_days": 89.2,
+      "recent_created_30d": 28
     },
     {
       "repo": "huaweicloud/huaweicloud-skills",
@@ -792,19 +803,8 @@
       "needs_triage": 0,
       "sla_breach": 41,
       "good_first": 0,
-      "max_age_days": 82.8,
+      "max_age_days": 83.8,
       "recent_created_30d": 6
-    },
-    {
-      "repo": "huaweicloud/devspace-devbridge",
-      "platform": "github",
-      "total": 56,
-      "open": 41,
-      "needs_triage": 0,
-      "sla_breach": 40,
-      "good_first": 0,
-      "max_age_days": 88.2,
-      "recent_created_30d": 28
     },
     {
       "repo": "huaweicloud/terraform-provider-huaweicloud",
@@ -814,8 +814,19 @@
       "needs_triage": 0,
       "sla_breach": 21,
       "good_first": 0,
-      "max_age_days": 115.6,
+      "max_age_days": 116.5,
       "recent_created_30d": 5
+    },
+    {
+      "repo": "huaweicloud/agentarts-sdk-python",
+      "platform": "github",
+      "total": 22,
+      "open": 16,
+      "needs_triage": 0,
+      "sla_breach": 6,
+      "good_first": 0,
+      "max_age_days": 192.0,
+      "recent_created_30d": 14
     },
     {
       "repo": "huaweicloud/aievspace-operation-guide",
@@ -825,19 +836,8 @@
       "needs_triage": 0,
       "sla_breach": 6,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 0
-    },
-    {
-      "repo": "huaweicloud/agentarts-sdk-python",
-      "platform": "github",
-      "total": 12,
-      "open": 6,
-      "needs_triage": 0,
-      "sla_breach": 5,
-      "good_first": 0,
-      "max_age_days": 191.0,
-      "recent_created_30d": 4
     },
     {
       "repo": "huaweicloud/rds-supabase-fullstack",
@@ -847,8 +847,8 @@
       "needs_triage": 0,
       "sla_breach": 5,
       "good_first": 0,
-      "max_age_days": 32.1,
-      "recent_created_30d": 3
+      "max_age_days": 33.1,
+      "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/huaweicloud-sdk-cpp-v3",
@@ -858,7 +858,7 @@
       "needs_triage": 0,
       "sla_breach": 5,
       "good_first": 0,
-      "max_age_days": 113.2,
+      "max_age_days": 114.2,
       "recent_created_30d": 0
     },
     {
@@ -869,7 +869,7 @@
       "needs_triage": 0,
       "sla_breach": 4,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 11
     },
     {
@@ -880,7 +880,7 @@
       "needs_triage": 0,
       "sla_breach": 3,
       "good_first": 0,
-      "max_age_days": 128.2,
+      "max_age_days": 129.1,
       "recent_created_30d": 1
     },
     {
@@ -891,19 +891,8 @@
       "needs_triage": 0,
       "sla_breach": 3,
       "good_first": 0,
-      "max_age_days": 120.2,
+      "max_age_days": 121.1,
       "recent_created_30d": 0
-    },
-    {
-      "repo": "huaweicloud/ModelArts-Lab",
-      "platform": "github",
-      "total": 65,
-      "open": 4,
-      "needs_triage": 0,
-      "sla_breach": 2,
-      "good_first": 0,
-      "max_age_days": 75.5,
-      "recent_created_30d": 2
     },
     {
       "repo": "huaweicloud/huaweicloud-csi-driver",
@@ -913,8 +902,19 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 35.8,
+      "max_age_days": 36.8,
       "recent_created_30d": 1
+    },
+    {
+      "repo": "huaweicloud/ModelArts-Lab",
+      "platform": "gitcode",
+      "total": 63,
+      "open": 2,
+      "needs_triage": 0,
+      "sla_breach": 2,
+      "good_first": 0,
+      "max_age_days": 76.4,
+      "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/aishell-dsh-plugins",
@@ -924,7 +924,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 0
     },
     {
@@ -935,7 +935,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 89.1,
+      "max_age_days": 90.1,
       "recent_created_30d": 0
     },
     {
@@ -946,7 +946,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 126.0,
+      "max_age_days": 127.0,
       "recent_created_30d": 0
     },
     {
@@ -957,19 +957,8 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 520.1,
+      "max_age_days": 521.0,
       "recent_created_30d": 0
-    },
-    {
-      "repo": "huaweicloud/huaweicloud-mcp",
-      "platform": "github",
-      "total": 2,
-      "open": 2,
-      "needs_triage": 0,
-      "sla_breach": 1,
-      "good_first": 0,
-      "max_age_days": 8.1,
-      "recent_created_30d": 2
     },
     {
       "repo": "huaweicloud/agentarts-adapter-js",
@@ -979,8 +968,19 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 25.1,
+      "max_age_days": 26.1,
       "recent_created_30d": 3
+    },
+    {
+      "repo": "huaweicloud/huaweicloud-mcp",
+      "platform": "github",
+      "total": 1,
+      "open": 1,
+      "needs_triage": 0,
+      "sla_breach": 1,
+      "good_first": 0,
+      "max_age_days": 9.1,
+      "recent_created_30d": 1
     },
     {
       "repo": "huaweicloud/huaweicloud-obs-obsfs",
@@ -990,7 +990,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 8.7,
+      "max_age_days": 9.7,
       "recent_created_30d": 1
     },
     {
@@ -1001,7 +1001,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 28.8,
+      "max_age_days": 29.7,
       "recent_created_30d": 1
     },
     {
@@ -1012,7 +1012,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 36.1,
+      "max_age_days": 37.1,
       "recent_created_30d": 0
     },
     {
@@ -1023,7 +1023,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 37.2,
+      "max_age_days": 38.2,
       "recent_created_30d": 0
     },
     {
@@ -1034,7 +1034,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 91.8,
+      "max_age_days": 92.8,
       "recent_created_30d": 0
     },
     {
@@ -1045,7 +1045,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 113.7,
+      "max_age_days": 114.7,
       "recent_created_30d": 0
     },
     {
@@ -1056,7 +1056,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 115.6,
+      "max_age_days": 116.5,
       "recent_created_30d": 0
     },
     {
@@ -1067,7 +1067,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 124.1,
+      "max_age_days": 125.1,
       "recent_created_30d": 0
     },
     {
@@ -1078,19 +1078,19 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 126.0,
+      "max_age_days": 126.9,
       "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/agentarts-sdk-js",
       "platform": "github",
-      "total": 8,
-      "open": 0,
+      "total": 9,
+      "open": 1,
       "needs_triage": 0,
       "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 0,
-      "recent_created_30d": 8
+      "max_age_days": 0.2,
+      "recent_created_30d": 9
     },
     {
       "repo": "huaweicloud/agentarts-instrumentation-python",
@@ -1100,7 +1100,7 @@
       "needs_triage": 0,
       "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 5.6,
+      "max_age_days": 6.6,
       "recent_created_30d": 1
     },
     {
@@ -1112,7 +1112,7 @@
       "sla_breach": 0,
       "good_first": 0,
       "max_age_days": 0,
-      "recent_created_30d": 6
+      "recent_created_30d": 1
     },
     {
       "repo": "huaweicloud/.github",
@@ -1122,7 +1122,7 @@
       "needs_triage": 0,
       "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 123.1,
+      "max_age_days": 124.1,
       "recent_created_30d": 0
     },
     {
@@ -1524,26 +1524,37 @@
   ],
   "by_needs_triage": [
     {
-      "repo": "huaweicloud/agentarts-sdk-python",
+      "repo": "huaweicloud/agentarts-sdk-js",
       "platform": "github",
-      "total": 12,
-      "open": 6,
+      "total": 9,
+      "open": 1,
       "needs_triage": 0,
-      "sla_breach": 5,
+      "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 191.0,
-      "recent_created_30d": 4
+      "max_age_days": 0.2,
+      "recent_created_30d": 9
     },
     {
-      "repo": "huaweicloud/huaweicloud-mcp",
+      "repo": "huaweicloud/agentarts-sdk-python",
       "platform": "github",
-      "total": 2,
-      "open": 2,
+      "total": 22,
+      "open": 16,
       "needs_triage": 0,
-      "sla_breach": 1,
+      "sla_breach": 6,
       "good_first": 0,
-      "max_age_days": 8.1,
-      "recent_created_30d": 2
+      "max_age_days": 192.0,
+      "recent_created_30d": 14
+    },
+    {
+      "repo": "huaweicloud/huaweicloud-devkit",
+      "platform": "github",
+      "total": 414,
+      "open": 171,
+      "needs_triage": 0,
+      "sla_breach": 170,
+      "good_first": 0,
+      "max_age_days": 114.1,
+      "recent_created_30d": 15
     },
     {
       "repo": "huaweicloud/devspace-devbridge",
@@ -1551,21 +1562,10 @@
       "total": 56,
       "open": 41,
       "needs_triage": 0,
-      "sla_breach": 40,
+      "sla_breach": 41,
       "good_first": 0,
-      "max_age_days": 88.2,
+      "max_age_days": 89.2,
       "recent_created_30d": 28
-    },
-    {
-      "repo": "huaweicloud/ModelArts-Lab",
-      "platform": "github",
-      "total": 65,
-      "open": 4,
-      "needs_triage": 0,
-      "sla_breach": 2,
-      "good_first": 0,
-      "max_age_days": 75.5,
-      "recent_created_30d": 2
     },
     {
       "repo": "huaweicloud/agentarts-adapter-js",
@@ -1575,19 +1575,8 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 25.1,
+      "max_age_days": 26.1,
       "recent_created_30d": 3
-    },
-    {
-      "repo": "huaweicloud/agentarts-sdk-js",
-      "platform": "github",
-      "total": 8,
-      "open": 0,
-      "needs_triage": 0,
-      "sla_breach": 0,
-      "good_first": 0,
-      "max_age_days": 0,
-      "recent_created_30d": 8
     },
     {
       "repo": "huaweicloud/terraform-provider-huaweicloud",
@@ -1597,19 +1586,8 @@
       "needs_triage": 0,
       "sla_breach": 21,
       "good_first": 0,
-      "max_age_days": 115.6,
+      "max_age_days": 116.5,
       "recent_created_30d": 5
-    },
-    {
-      "repo": "huaweicloud/huaweicloud-devkit",
-      "platform": "github",
-      "total": 413,
-      "open": 171,
-      "needs_triage": 0,
-      "sla_breach": 170,
-      "good_first": 0,
-      "max_age_days": 113.1,
-      "recent_created_30d": 15
     },
     {
       "repo": "huaweicloud/devspace-devbox",
@@ -1619,7 +1597,7 @@
       "needs_triage": 0,
       "sla_breach": 4,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 11
     },
     {
@@ -1630,7 +1608,7 @@
       "needs_triage": 0,
       "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 5.6,
+      "max_age_days": 6.6,
       "recent_created_30d": 1
     },
     {
@@ -1641,7 +1619,18 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 35.8,
+      "max_age_days": 36.8,
+      "recent_created_30d": 1
+    },
+    {
+      "repo": "huaweicloud/huaweicloud-mcp",
+      "platform": "github",
+      "total": 1,
+      "open": 1,
+      "needs_triage": 0,
+      "sla_breach": 1,
+      "good_first": 0,
+      "max_age_days": 9.1,
       "recent_created_30d": 1
     },
     {
@@ -1652,7 +1641,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 8.7,
+      "max_age_days": 9.7,
       "recent_created_30d": 1
     },
     {
@@ -1663,7 +1652,7 @@
       "needs_triage": 0,
       "sla_breach": 41,
       "good_first": 0,
-      "max_age_days": 82.8,
+      "max_age_days": 83.8,
       "recent_created_30d": 6
     },
     {
@@ -1674,7 +1663,7 @@
       "needs_triage": 0,
       "sla_breach": 3,
       "good_first": 0,
-      "max_age_days": 128.2,
+      "max_age_days": 129.1,
       "recent_created_30d": 1
     },
     {
@@ -1685,7 +1674,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 28.8,
+      "max_age_days": 29.7,
       "recent_created_30d": 1
     },
     {
@@ -1697,7 +1686,7 @@
       "sla_breach": 0,
       "good_first": 0,
       "max_age_days": 0,
-      "recent_created_30d": 6
+      "recent_created_30d": 1
     },
     {
       "repo": "huaweicloud/rds-supabase-fullstack",
@@ -1707,8 +1696,8 @@
       "needs_triage": 0,
       "sla_breach": 5,
       "good_first": 0,
-      "max_age_days": 32.1,
-      "recent_created_30d": 3
+      "max_age_days": 33.1,
+      "recent_created_30d": 0
     },
     {
       "repo": "huaweicloud/huaweicloud-sdk-go-v3",
@@ -1718,7 +1707,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 36.1,
+      "max_age_days": 37.1,
       "recent_created_30d": 0
     },
     {
@@ -1729,7 +1718,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 37.2,
+      "max_age_days": 38.2,
       "recent_created_30d": 0
     },
     {
@@ -1740,7 +1729,7 @@
       "needs_triage": 0,
       "sla_breach": 3,
       "good_first": 0,
-      "max_age_days": 120.2,
+      "max_age_days": 121.1,
       "recent_created_30d": 0
     },
     {
@@ -1751,7 +1740,7 @@
       "needs_triage": 0,
       "sla_breach": 5,
       "good_first": 0,
-      "max_age_days": 113.2,
+      "max_age_days": 114.2,
       "recent_created_30d": 0
     },
     {
@@ -1762,7 +1751,18 @@
       "needs_triage": 0,
       "sla_breach": 6,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
+      "recent_created_30d": 0
+    },
+    {
+      "repo": "huaweicloud/ModelArts-Lab",
+      "platform": "gitcode",
+      "total": 63,
+      "open": 2,
+      "needs_triage": 0,
+      "sla_breach": 2,
+      "good_first": 0,
+      "max_age_days": 76.4,
       "recent_created_30d": 0
     },
     {
@@ -1773,7 +1773,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 76.3,
+      "max_age_days": 77.3,
       "recent_created_30d": 0
     },
     {
@@ -1784,7 +1784,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 89.1,
+      "max_age_days": 90.1,
       "recent_created_30d": 0
     },
     {
@@ -1795,7 +1795,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 91.8,
+      "max_age_days": 92.8,
       "recent_created_30d": 0
     },
     {
@@ -1806,7 +1806,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 113.7,
+      "max_age_days": 114.7,
       "recent_created_30d": 0
     },
     {
@@ -1817,7 +1817,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 115.6,
+      "max_age_days": 116.5,
       "recent_created_30d": 0
     },
     {
@@ -1828,7 +1828,7 @@
       "needs_triage": 0,
       "sla_breach": 0,
       "good_first": 0,
-      "max_age_days": 123.1,
+      "max_age_days": 124.1,
       "recent_created_30d": 0
     },
     {
@@ -1839,7 +1839,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 124.1,
+      "max_age_days": 125.1,
       "recent_created_30d": 0
     },
     {
@@ -1850,7 +1850,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 126.0,
+      "max_age_days": 127.0,
       "recent_created_30d": 0
     },
     {
@@ -1861,7 +1861,7 @@
       "needs_triage": 0,
       "sla_breach": 1,
       "good_first": 0,
-      "max_age_days": 126.0,
+      "max_age_days": 126.9,
       "recent_created_30d": 0
     },
     {
@@ -1872,7 +1872,7 @@
       "needs_triage": 0,
       "sla_breach": 426,
       "good_first": 0,
-      "max_age_days": 269.5,
+      "max_age_days": 270.5,
       "recent_created_30d": 0
     },
     {
@@ -1883,7 +1883,7 @@
       "needs_triage": 0,
       "sla_breach": 2,
       "good_first": 0,
-      "max_age_days": 520.1,
+      "max_age_days": 521.0,
       "recent_created_30d": 0
     },
     {
@@ -2316,8 +2316,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 520.1,
-      "last_update_days": 45.7,
+      "age_days": 521.0,
+      "last_update_days": 46.7,
       "needs_triage": false,
       "unassigned": true
     },
@@ -2350,8 +2350,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 269.5,
-      "last_update_days": 15.2,
+      "age_days": 270.5,
+      "last_update_days": 16.2,
       "needs_triage": false,
       "unassigned": true
     },
@@ -2383,8 +2383,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 268.1,
-      "last_update_days": 134.9,
+      "age_days": 269.1,
+      "last_update_days": 135.9,
       "needs_triage": false,
       "unassigned": true
     },
@@ -2416,8 +2416,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 220.1,
-      "last_update_days": 22.8,
+      "age_days": 221.1,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2449,8 +2449,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 17.7,
+      "age_days": 220.8,
+      "last_update_days": 18.7,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2482,8 +2482,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2515,8 +2515,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2548,8 +2548,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2581,8 +2581,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2614,8 +2614,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 218.1,
-      "last_update_days": 22.8,
+      "age_days": 219.1,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     }
@@ -2653,8 +2653,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 520.1,
-      "last_update_days": 45.7,
+      "age_days": 521.0,
+      "last_update_days": 46.7,
       "needs_triage": false,
       "unassigned": true
     },
@@ -2687,8 +2687,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 269.5,
-      "last_update_days": 15.2,
+      "age_days": 270.5,
+      "last_update_days": 16.2,
       "needs_triage": false,
       "unassigned": true
     },
@@ -2720,8 +2720,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 268.1,
-      "last_update_days": 134.9,
+      "age_days": 269.1,
+      "last_update_days": 135.9,
       "needs_triage": false,
       "unassigned": true
     },
@@ -2753,8 +2753,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 220.1,
-      "last_update_days": 22.8,
+      "age_days": 221.1,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2786,8 +2786,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 17.7,
+      "age_days": 220.8,
+      "last_update_days": 18.7,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2819,8 +2819,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2852,8 +2852,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2885,8 +2885,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2918,8 +2918,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 219.8,
-      "last_update_days": 22.8,
+      "age_days": 220.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2951,8 +2951,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 218.1,
-      "last_update_days": 22.8,
+      "age_days": 219.1,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -2984,8 +2984,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 218.1,
-      "last_update_days": 22.8,
+      "age_days": 219.1,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3017,8 +3017,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 218.0,
-      "last_update_days": 22.8,
+      "age_days": 219.0,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3050,8 +3050,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.9,
-      "last_update_days": 22.8,
+      "age_days": 218.9,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3083,8 +3083,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.9,
-      "last_update_days": 17.7,
+      "age_days": 218.9,
+      "last_update_days": 18.7,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3116,8 +3116,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.9,
-      "last_update_days": 17.7,
+      "age_days": 218.9,
+      "last_update_days": 18.7,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3149,8 +3149,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.9,
-      "last_update_days": 17.7,
+      "age_days": 218.9,
+      "last_update_days": 18.7,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3182,8 +3182,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.9,
-      "last_update_days": 17.7,
+      "age_days": 218.9,
+      "last_update_days": 18.7,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3215,8 +3215,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.9,
-      "last_update_days": 22.8,
+      "age_days": 218.9,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3248,8 +3248,8 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.9,
-      "last_update_days": 22.8,
+      "age_days": 218.9,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     },
@@ -3281,351 +3281,379 @@
       "column": "backlog",
       "sla_breach": true,
       "sla_warning": false,
-      "age_days": 217.8,
-      "last_update_days": 22.8,
+      "age_days": 218.8,
+      "last_update_days": 23.8,
       "needs_triage": false,
       "unassigned": false
     }
   ],
   "recent": [
     {
-      "key": "github:huaweicloud/agentarts-sdk-python:103",
-      "platform": "github",
-      "repo": "agentarts-sdk-python",
-      "repo_full": "huaweicloud/agentarts-sdk-python",
-      "number": 103,
-      "title": "[Bug]: LangGraph converter drops all but the first parallel tool call",
-      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/103",
-      "state": "closed",
-      "created_at": "2026-12-18T05:36:01Z",
-      "updated_at": "2026-12-18T05:36:29Z",
-      "closed_at": "2026-12-18T05:36:29Z",
-      "comments": 1,
-      "assignee": null,
-      "author": "amazon-yu",
-      "labels": [],
-      "type": "other",
-      "priority": "unknown",
-      "area": null,
-      "status_label": null,
-      "good_first": false,
-      "help_wanted": false,
-      "column": "done",
-      "sla_breach": false,
-      "sla_warning": false,
-      "age_days": 0.0,
-      "last_update_days": 0.0,
-      "needs_triage": false,
-      "unassigned": false
-    },
-    {
-      "key": "github:huaweicloud/huaweicloud-mcp:35",
-      "platform": "github",
-      "repo": "huaweicloud-mcp",
-      "repo_full": "huaweicloud/huaweicloud-mcp",
-      "number": 35,
-      "title": "ecs_common tests import a nonexistent package name and cannot be collected",
-      "url": "https://github.com/huaweicloud/huaweicloud-mcp/issues/35",
-      "state": "open",
-      "created_at": "2026-12-18T05:35:24Z",
-      "updated_at": "2026-12-18T05:35:56Z",
-      "closed_at": null,
-      "comments": 2,
-      "assignee": null,
-      "author": "amazon-yu",
-      "labels": [
-        "agent/triaged",
-        "area/ci-cd",
-        "priority/high",
-        "status/triaged",
-        "type/bug"
-      ],
-      "type": "bug",
-      "priority": "high",
-      "area": "ci-cd",
-      "status_label": "status/triaged",
-      "good_first": false,
-      "help_wanted": false,
-      "column": "backlog",
-      "sla_breach": false,
-      "sla_warning": false,
-      "age_days": 0.0,
-      "last_update_days": 0.0,
-      "needs_triage": false,
-      "unassigned": true
-    },
-    {
-      "key": "github:huaweicloud/agentarts-sdk-python:102",
-      "platform": "github",
-      "repo": "agentarts-sdk-python",
-      "repo_full": "huaweicloud/agentarts-sdk-python",
-      "number": 102,
-      "title": "LangGraph converter drops all but the first tool call of an AIMessage",
-      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/102",
-      "state": "open",
-      "created_at": "2026-12-18T05:35:22Z",
-      "updated_at": "2026-12-18T05:35:22Z",
-      "closed_at": null,
-      "comments": 0,
-      "assignee": null,
-      "author": "amazon-yu",
-      "labels": [],
-      "type": "other",
-      "priority": "unknown",
-      "area": null,
-      "status_label": null,
-      "good_first": false,
-      "help_wanted": false,
-      "column": "backlog",
-      "sla_breach": false,
-      "sla_warning": false,
-      "age_days": 0.0,
-      "last_update_days": 0.0,
-      "needs_triage": false,
-      "unassigned": true
-    },
-    {
-      "key": "github:huaweicloud/devspace-devbridge:94",
-      "platform": "github",
-      "repo": "devspace-devbridge",
-      "repo_full": "huaweicloud/devspace-devbridge",
-      "number": 94,
-      "title": "[Feature]:",
-      "url": "https://github.com/huaweicloud/devspace-devbridge/issues/94",
-      "state": "open",
-      "created_at": "2026-12-18T03:38:50Z",
-      "updated_at": "2026-12-18T03:40:25Z",
-      "closed_at": null,
-      "comments": 1,
-      "assignee": null,
-      "author": "yaozhengpei0628-hue",
-      "labels": [],
-      "type": "other",
-      "priority": "unknown",
-      "area": null,
-      "status_label": null,
-      "good_first": false,
-      "help_wanted": false,
-      "column": "backlog",
-      "sla_breach": false,
-      "sla_warning": false,
-      "age_days": 0.1,
-      "last_update_days": 0.1,
-      "needs_triage": false,
-      "unassigned": true
-    },
-    {
-      "key": "github:huaweicloud/ModelArts-Lab:1917",
-      "platform": "github",
-      "repo": "ModelArts-Lab",
-      "repo_full": "huaweicloud/ModelArts-Lab",
-      "number": 1917,
-      "title": "[Bug]: DeepFM min-max scaling initializes both extremes to 0, skewing every feature",
-      "url": "https://github.com/huaweicloud/ModelArts-Lab/issues/1917",
-      "state": "open",
-      "created_at": "2026-12-17T09:34:37Z",
-      "updated_at": "2026-12-17T12:01:10Z",
-      "closed_at": null,
-      "comments": 0,
-      "assignee": null,
-      "author": "amazon-yu",
-      "labels": [
-        "agent/triaged",
-        "priority/medium",
-        "type/bug"
-      ],
-      "type": "bug",
-      "priority": "medium",
-      "area": null,
-      "status_label": null,
-      "good_first": false,
-      "help_wanted": false,
-      "column": "backlog",
-      "sla_breach": false,
-      "sla_warning": true,
-      "age_days": 0.9,
-      "last_update_days": 0.8,
-      "needs_triage": false,
-      "unassigned": true
-    },
-    {
-      "key": "github:huaweicloud/ModelArts-Lab:1918",
-      "platform": "github",
-      "repo": "ModelArts-Lab",
-      "repo_full": "huaweicloud/ModelArts-Lab",
-      "number": 1918,
-      "title": "[Bug]: HiLens detection boxes are grouped one class off, so NMS suppresses across classes",
-      "url": "https://github.com/huaweicloud/ModelArts-Lab/issues/1918",
-      "state": "open",
-      "created_at": "2026-12-17T09:34:37Z",
-      "updated_at": "2026-12-17T12:01:09Z",
-      "closed_at": null,
-      "comments": 0,
-      "assignee": null,
-      "author": "amazon-yu",
-      "labels": [
-        "agent/triaged",
-        "priority/medium",
-        "type/bug"
-      ],
-      "type": "bug",
-      "priority": "medium",
-      "area": null,
-      "status_label": null,
-      "good_first": false,
-      "help_wanted": false,
-      "column": "backlog",
-      "sla_breach": false,
-      "sla_warning": true,
-      "age_days": 0.9,
-      "last_update_days": 0.8,
-      "needs_triage": false,
-      "unassigned": true
-    },
-    {
-      "key": "github:huaweicloud/agentarts-adapter-js:50",
-      "platform": "github",
-      "repo": "agentarts-adapter-js",
-      "repo_full": "huaweicloud/agentarts-adapter-js",
-      "number": 50,
-      "title": "bug(dsh): session-persistence 与 memory 共用云端 Session ID，导致会话持久化读写冲突",
-      "url": "https://github.com/huaweicloud/agentarts-adapter-js/issues/50",
-      "state": "closed",
-      "created_at": "2026-12-17T03:30:09Z",
-      "updated_at": "2026-12-17T10:31:13Z",
-      "closed_at": "2026-12-17T10:31:04Z",
-      "comments": 2,
-      "assignee": null,
-      "author": "wangjun-hw",
-      "labels": [
-        "agent/triaged",
-        "area/api",
-        "priority/high",
-        "status/resolved",
-        "type/bug"
-      ],
-      "type": "bug",
-      "priority": "high",
-      "area": "api",
-      "status_label": "status/resolved",
-      "good_first": false,
-      "help_wanted": false,
-      "column": "done",
-      "sla_breach": false,
-      "sla_warning": false,
-      "age_days": 1.1,
-      "last_update_days": 0.8,
-      "needs_triage": false,
-      "unassigned": false
-    },
-    {
-      "key": "github:huaweicloud/agentarts-sdk-js:42",
+      "key": "github:huaweicloud/agentarts-sdk-js:45",
       "platform": "github",
       "repo": "agentarts-sdk-js",
       "repo_full": "huaweicloud/agentarts-sdk-js",
-      "number": 42,
-      "title": "A2A snapshot-only readers keep subscriber slots after the stream is closed",
-      "url": "https://github.com/huaweicloud/agentarts-sdk-js/issues/42",
-      "state": "closed",
-      "created_at": "2026-12-17T00:08:09Z",
-      "updated_at": "2026-12-17T03:11:14Z",
-      "closed_at": "2026-12-17T03:11:07Z",
+      "number": 45,
+      "title": "AG-UI replay drops parentRunId from RUN_STARTED for a completed child run",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-js/issues/45",
+      "state": "open",
+      "created_at": "2026-12-19T00:08:21Z",
+      "updated_at": "2026-12-19T00:08:39Z",
+      "closed_at": null,
       "comments": 3,
       "assignee": "pengmoubuaixuexi",
       "author": "pengmoubuaixuexi",
       "labels": [
         "agent/triaged",
-        "area/sdk",
+        "area/api",
         "priority/critical",
-        "status/resolved",
-        "type/bug"
+        "type/documentation"
       ],
-      "type": "bug",
+      "type": "documentation",
       "priority": "critical",
-      "area": "sdk",
-      "status_label": "status/resolved",
-      "good_first": false,
-      "help_wanted": false,
-      "column": "done",
-      "sla_breach": false,
-      "sla_warning": false,
-      "age_days": 1.3,
-      "last_update_days": 1.1,
-      "needs_triage": false,
-      "unassigned": false
-    },
-    {
-      "key": "github:huaweicloud/terraform-provider-huaweicloud:10567",
-      "platform": "github",
-      "repo": "terraform-provider-huaweicloud",
-      "repo_full": "huaweicloud/terraform-provider-huaweicloud",
-      "number": 10567,
-      "title": "huaweicloud_compute_instance: an existing EIP should not be deleted by default",
-      "url": "https://github.com/huaweicloud/terraform-provider-huaweicloud/issues/10567",
-      "state": "open",
-      "created_at": "2026-12-15T18:35:22Z",
-      "updated_at": "2026-12-16T08:13:40Z",
-      "closed_at": null,
-      "comments": 0,
-      "assignee": null,
-      "author": "gutierrezps",
-      "labels": [
-        "agent/triaged",
-        "area/ci-cd",
-        "area/web",
-        "priority/low",
-        "type/question"
-      ],
-      "type": "question",
-      "priority": "low",
-      "area": "ci-cd",
+      "area": "api",
       "status_label": null,
       "good_first": false,
       "help_wanted": false,
       "column": "backlog",
-      "sla_breach": true,
+      "sla_breach": false,
       "sla_warning": false,
-      "age_days": 2.5,
-      "last_update_days": 1.9,
+      "age_days": 0.2,
+      "last_update_days": 0.2,
+      "needs_triage": false,
+      "unassigned": false
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:115",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 115,
+      "title": "流式请求怎么纳入并发限流",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/115",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:54Z",
+      "updated_at": "2026-12-18T11:43:30Z",
+      "closed_at": null,
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/sdk",
+        "area/web",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "sdk",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
       "needs_triage": false,
       "unassigned": true
     },
     {
-      "key": "github:huaweicloud/huaweicloud-devkit:1256",
+      "key": "github:huaweicloud/agentarts-sdk-python:116",
       "platform": "github",
-      "repo": "huaweicloud-devkit",
-      "repo_full": "huaweicloud/huaweicloud-devkit",
-      "number": 1256,
-      "title": "[Feature]: Supabase 体验报告 8 项优化点：护栏重试出路、smtp_config 预览校验、NO_PROXY 注入清洗、MCP 配置诊断等",
-      "url": "https://github.com/huaweicloud/huaweicloud-devkit/issues/1256",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 116,
+      "title": "BUG-01 / 03 / 09 的修复口径",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/116",
       "state": "open",
-      "created_at": "2026-12-15T11:41:49Z",
-      "updated_at": "2026-12-16T01:08:30Z",
+      "created_at": "2026-12-18T10:34:54Z",
+      "updated_at": "2026-12-18T11:43:28Z",
       "closed_at": null,
-      "comments": 16,
-      "assignee": "zrr000212-netizen",
-      "author": "lithinkit",
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/sdk",
+        "area/web",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "sdk",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
+      "needs_triage": false,
+      "unassigned": true
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:107",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 107,
+      "title": "BUG-07 / BUG-10 两条误报怎么处置",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/107",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:53Z",
+      "updated_at": "2026-12-18T11:43:40Z",
+      "closed_at": null,
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/sdk",
+        "area/web",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "sdk",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
+      "needs_triage": false,
+      "unassigned": true
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:108",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 108,
+      "title": "错误响应契约怎么统一（含 500 脱敏）",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/108",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:53Z",
+      "updated_at": "2026-12-18T11:43:39Z",
+      "closed_at": null,
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/sdk",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "sdk",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
+      "needs_triage": false,
+      "unassigned": true
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:109",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 109,
+      "title": "trace_id / span_id 是实现还是修订文档",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/109",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:53Z",
+      "updated_at": "2026-12-18T11:43:37Z",
+      "closed_at": null,
+      "comments": 1,
+      "assignee": "xjc961125",
+      "author": "xjc961125",
       "labels": [
         "agent/triaged",
         "area/api",
-        "area/core",
-        "priority/critical",
-        "status/in-progress",
-        "type/bug"
+        "area/ci-cd",
+        "area/sdk",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
       ],
       "type": "bug",
-      "priority": "critical",
+      "priority": "medium",
       "area": "api",
-      "status_label": "status/in-progress",
+      "status_label": null,
       "good_first": false,
       "help_wanted": false,
-      "column": "in-progress",
-      "sla_breach": true,
+      "column": "backlog",
+      "sla_breach": false,
       "sla_warning": false,
-      "age_days": 2.8,
-      "last_update_days": 2.2,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
       "needs_triage": false,
       "unassigned": false
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:110",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 110,
+      "title": "请求体大小上限设不设、设多少",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/110",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:53Z",
+      "updated_at": "2026-12-18T11:43:36Z",
+      "closed_at": null,
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/sdk",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "sdk",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
+      "needs_triage": false,
+      "unassigned": true
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:112",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 112,
+      "title": "RequestContext 补 user_id / workload_access_token 还是改文档",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/112",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:53Z",
+      "updated_at": "2026-12-18T11:43:34Z",
+      "closed_at": null,
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/api",
+        "area/sdk",
+        "area/security",
+        "area/web",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "api",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
+      "needs_triage": false,
+      "unassigned": true
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:113",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 113,
+      "title": "上下文注入按位置、注解还是形参名",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/113",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:53Z",
+      "updated_at": "2026-12-18T11:43:32Z",
+      "closed_at": null,
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/sdk",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "sdk",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
+      "needs_triage": false,
+      "unassigned": true
+    },
+    {
+      "key": "github:huaweicloud/agentarts-sdk-python:114",
+      "platform": "github",
+      "repo": "agentarts-sdk-python",
+      "repo_full": "huaweicloud/agentarts-sdk-python",
+      "number": 114,
+      "title": "MCP 版本头校验范围与报错文案",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-python/issues/114",
+      "state": "open",
+      "created_at": "2026-12-18T10:34:53Z",
+      "updated_at": "2026-12-18T11:43:31Z",
+      "closed_at": null,
+      "comments": 0,
+      "assignee": null,
+      "author": "xjc961125",
+      "labels": [
+        "agent/triaged",
+        "area/sdk",
+        "priority/medium",
+        "type/bug",
+        "wayfinder:grilling"
+      ],
+      "type": "bug",
+      "priority": "medium",
+      "area": "sdk",
+      "status_label": null,
+      "good_first": false,
+      "help_wanted": false,
+      "column": "backlog",
+      "sla_breach": false,
+      "sla_warning": true,
+      "age_days": 0.8,
+      "last_update_days": 0.8,
+      "needs_triage": false,
+      "unassigned": true
     }
   ]
 }
