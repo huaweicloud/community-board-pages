@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-23T06:58:35.010047+00:00",
+  "generated_at": "2026-12-24T07:11:51.673415+00:00",
   "window_days": 90,
   "days": [
-    {
-      "date": "2026-09-25",
-      "created": 1,
-      "closed": 0,
-      "open_cum": 593,
-      "github_created": 1,
-      "gitcode_created": 0
-    },
     {
       "date": "2026-09-26",
       "created": 2,
@@ -716,9 +708,17 @@
     },
     {
       "date": "2026-12-23",
+      "created": 9,
+      "closed": 8,
+      "open_cum": 765,
+      "github_created": 9,
+      "gitcode_created": 0
+    },
+    {
+      "date": "2026-12-24",
       "created": 2,
-      "closed": 0,
-      "open_cum": 766,
+      "closed": 4,
+      "open_cum": 763,
       "github_created": 2,
       "gitcode_created": 0
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:58:35.010047+00:00",
+  "generated_at": "2026-12-24T07:11:51.673415+00:00",
   "dims": [
     {
       "id": "d1",
@@ -273,7 +273,7 @@
       "name": "代码质量"
     },
     "d3": {
-      "score": 46.2,
+      "score": 46.5,
       "grade": "一般",
       "weight": 10,
       "name": "Issue管理"
@@ -309,7 +309,7 @@
       "name": "许可证合规"
     },
     "d9": {
-      "score": 20.9,
+      "score": 21.0,
       "grade": "不足",
       "weight": 6,
       "name": "可观测性"
@@ -333,7 +333,7 @@
       "name": "代码质量"
     },
     "d3": {
-      "score": 50.4,
+      "score": 50.6,
       "grade": "一般",
       "weight": 10,
       "name": "Issue管理"
@@ -369,7 +369,7 @@
       "name": "许可证合规"
     },
     "d9": {
-      "score": 32.5,
+      "score": 32.6,
       "grade": "不足",
       "weight": 6,
       "name": "可观测性"
@@ -384,8 +384,8 @@
       "repo": "huaweicloud/agentarts-sdk-js",
       "platform": "github",
       "stars": 1,
-      "open_issues": 2,
-      "open_prs": 3,
+      "open_issues": 3,
+      "open_prs": 5,
       "total": 92.4,
       "grade": "优秀",
       "dims": {
@@ -499,11 +499,129 @@
       }
     },
     {
+      "repo": "huaweicloud/agentarts-adapter-js",
+      "platform": "github",
+      "stars": 0,
+      "open_issues": 1,
+      "open_prs": 2,
+      "total": 88.7,
+      "grade": "优秀",
+      "dims": {
+        "d1": {
+          "score": 100,
+          "grade": "优秀",
+          "checks": {
+            "仓库描述": true,
+            "Topics≥3": true,
+            "README": true,
+            "非僵尸仓库": true,
+            "LICENSE": true
+          },
+          "conclusion": "得分 100/100（优秀）。各项达标。"
+        },
+        "d2": {
+          "score": 85,
+          "grade": "优秀",
+          "checks": {
+            "CI 工作流": true,
+            "Dependabot": true,
+            "安全扫描(CodeQL)": false,
+            "贡献者≥2": true,
+            "主语言标识": true,
+            "SECURITY.md": true
+          },
+          "conclusion": "得分 85/100（优秀）。不足：安全扫描(CodeQL)。"
+        },
+        "d3": {
+          "score": 100,
+          "grade": "优秀",
+          "checks": {
+            "有 Issue": true,
+            "关闭率≥70%": true,
+            "无僵尸 Issue": true,
+            "标签体系": true,
+            "Issue 模板": true
+          },
+          "conclusion": "得分 100/100（优秀）。各项达标。"
+        },
+        "d4": {
+          "score": 75,
+          "grade": "良好",
+          "checks": {
+            "有 PR 活动": true,
+            "合并率≥90%": false,
+            "无积压 PR": true,
+            "PR 模板": true,
+            "近30天有合并": true
+          },
+          "conclusion": "得分 75/100（良好）。不足：合并率≥90%。"
+        },
+        "d5": {
+          "score": 100,
+          "grade": "优秀",
+          "checks": {
+            "工作流存在": true,
+            "CI/测试/lint": true,
+            "release/publish": true,
+            "Dependabot": true
+          },
+          "conclusion": "得分 100/100（优秀）。各项达标。"
+        },
+        "d6": {
+          "score": 64,
+          "grade": "良好",
+          "checks": {
+            "分支保护": null,
+            "Release/Tag": true,
+            "SemVer 标签": true,
+            "CHANGELOG": false
+          },
+          "conclusion": "得分 64/100（良好）。不足：CHANGELOG。（信息未知：分支保护）"
+        },
+        "d7": {
+          "score": 95,
+          "grade": "优秀",
+          "checks": {
+            "README": true,
+            "CONTRIBUTING.md": true,
+            "SECURITY.md": true,
+            "CODE_OF_CONDUCT": true,
+            "Issue 模板": true,
+            "PR 模板": true,
+            "Discussions": false
+          },
+          "conclusion": "得分 95/100（优秀）。不足：Discussions。"
+        },
+        "d8": {
+          "score": 100,
+          "grade": "优秀",
+          "checks": {
+            "存在 LICENSE": true,
+            "License 可识别": true,
+            "非 GPL": true
+          },
+          "conclusion": "得分 100/100（优秀）。各项达标。"
+        },
+        "d9": {
+          "score": 80,
+          "grade": "优秀",
+          "checks": {
+            "近30天合并 PR": true,
+            "关闭率≥70%": true,
+            "有 CI": true,
+            "有 Stars": false,
+            "社区文件≥2": true
+          },
+          "conclusion": "得分 80/100（优秀）。不足：有 Stars。"
+        }
+      }
+    },
+    {
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "github",
       "stars": 72,
-      "open_issues": 168,
-      "open_prs": 33,
+      "open_issues": 166,
+      "open_prs": 32,
       "total": 87.8,
       "grade": "优秀",
       "dims": {
@@ -613,124 +731,6 @@
             "社区文件≥2": true
           },
           "conclusion": "得分 80/100（优秀）。不足：关闭率≥70%。"
-        }
-      }
-    },
-    {
-      "repo": "huaweicloud/agentarts-adapter-js",
-      "platform": "github",
-      "stars": 0,
-      "open_issues": 2,
-      "open_prs": 1,
-      "total": 84.5,
-      "grade": "优秀",
-      "dims": {
-        "d1": {
-          "score": 100,
-          "grade": "优秀",
-          "checks": {
-            "仓库描述": true,
-            "Topics≥3": true,
-            "README": true,
-            "非僵尸仓库": true,
-            "LICENSE": true
-          },
-          "conclusion": "得分 100/100（优秀）。各项达标。"
-        },
-        "d2": {
-          "score": 85,
-          "grade": "优秀",
-          "checks": {
-            "CI 工作流": true,
-            "Dependabot": true,
-            "安全扫描(CodeQL)": false,
-            "贡献者≥2": true,
-            "主语言标识": true,
-            "SECURITY.md": true
-          },
-          "conclusion": "得分 85/100（优秀）。不足：安全扫描(CodeQL)。"
-        },
-        "d3": {
-          "score": 70,
-          "grade": "良好",
-          "checks": {
-            "有 Issue": true,
-            "关闭率≥70%": false,
-            "无僵尸 Issue": true,
-            "标签体系": true,
-            "Issue 模板": true
-          },
-          "conclusion": "得分 70/100（良好）。不足：关闭率≥70%。"
-        },
-        "d4": {
-          "score": 75,
-          "grade": "良好",
-          "checks": {
-            "有 PR 活动": true,
-            "合并率≥90%": false,
-            "无积压 PR": true,
-            "PR 模板": true,
-            "近30天有合并": true
-          },
-          "conclusion": "得分 75/100（良好）。不足：合并率≥90%。"
-        },
-        "d5": {
-          "score": 100,
-          "grade": "优秀",
-          "checks": {
-            "工作流存在": true,
-            "CI/测试/lint": true,
-            "release/publish": true,
-            "Dependabot": true
-          },
-          "conclusion": "得分 100/100（优秀）。各项达标。"
-        },
-        "d6": {
-          "score": 64,
-          "grade": "良好",
-          "checks": {
-            "分支保护": null,
-            "Release/Tag": true,
-            "SemVer 标签": true,
-            "CHANGELOG": false
-          },
-          "conclusion": "得分 64/100（良好）。不足：CHANGELOG。（信息未知：分支保护）"
-        },
-        "d7": {
-          "score": 95,
-          "grade": "优秀",
-          "checks": {
-            "README": true,
-            "CONTRIBUTING.md": true,
-            "SECURITY.md": true,
-            "CODE_OF_CONDUCT": true,
-            "Issue 模板": true,
-            "PR 模板": true,
-            "Discussions": false
-          },
-          "conclusion": "得分 95/100（优秀）。不足：Discussions。"
-        },
-        "d8": {
-          "score": 100,
-          "grade": "优秀",
-          "checks": {
-            "存在 LICENSE": true,
-            "License 可识别": true,
-            "非 GPL": true
-          },
-          "conclusion": "得分 100/100（优秀）。各项达标。"
-        },
-        "d9": {
-          "score": 60,
-          "grade": "良好",
-          "checks": {
-            "近30天合并 PR": true,
-            "关闭率≥70%": false,
-            "有 CI": true,
-            "有 Stars": false,
-            "社区文件≥2": true
-          },
-          "conclusion": "得分 60/100（良好）。不足：关闭率≥70%、有 Stars。"
         }
       }
     },
@@ -1447,7 +1447,7 @@
       "platform": "github",
       "stars": 0,
       "open_issues": 0,
-      "open_prs": 4,
+      "open_prs": 5,
       "total": 76.9,
       "grade": "良好",
       "dims": {
@@ -1565,7 +1565,7 @@
       "platform": "github",
       "stars": 274,
       "open_issues": 21,
-      "open_prs": 14,
+      "open_prs": 12,
       "total": 74.9,
       "grade": "良好",
       "dims": {
@@ -1799,9 +1799,9 @@
     {
       "repo": "huaweicloud/cloudrobo-sdk-client",
       "platform": "github",
-      "stars": 17,
+      "stars": 18,
       "open_issues": 0,
-      "open_prs": 2,
+      "open_prs": 0,
       "total": 67.6,
       "grade": "良好",
       "dims": {
@@ -2862,7 +2862,7 @@
       "repo": "huaweicloud/agentarts-sdk-python",
       "platform": "github",
       "stars": 23,
-      "open_issues": 11,
+      "open_issues": 12,
       "open_prs": 8,
       "total": 62.5,
       "grade": "良好",
@@ -4160,7 +4160,7 @@
       "repo": "huaweicloud/devspace-devbridge",
       "platform": "github",
       "stars": 15,
-      "open_issues": 25,
+      "open_issues": 23,
       "open_prs": 14,
       "total": 55.7,
       "grade": "一般",
@@ -14777,10 +14777,128 @@
       }
     },
     {
+      "repo": "huaweicloud/agentarts-adapter-js",
+      "platform": "gitcode",
+      "stars": 0,
+      "open_issues": 1,
+      "open_prs": 0,
+      "total": 22.5,
+      "grade": "不足",
+      "dims": {
+        "d1": {
+          "score": 52,
+          "grade": "一般",
+          "checks": {
+            "仓库描述": true,
+            "Topics≥3": false,
+            "README": null,
+            "非僵尸仓库": true,
+            "LICENSE": false
+          },
+          "conclusion": "得分 52/100（一般）。不足：Topics≥3、LICENSE。（信息未知：README）"
+        },
+        "d2": {
+          "score": 18,
+          "grade": "不足",
+          "checks": {
+            "CI 工作流": false,
+            "Dependabot": null,
+            "安全扫描(CodeQL)": false,
+            "贡献者≥2": null,
+            "主语言标识": true,
+            "SECURITY.md": null
+          },
+          "conclusion": "得分 18/100（不足）。不足：CI 工作流、安全扫描(CodeQL)。（信息未知：Dependabot、贡献者≥2、SECURITY.md）"
+        },
+        "d3": {
+          "score": 100,
+          "grade": "优秀",
+          "checks": {
+            "有 Issue": true,
+            "关闭率≥70%": true,
+            "无僵尸 Issue": true,
+            "标签体系": true,
+            "Issue 模板": null
+          },
+          "conclusion": "得分 100/100（优秀）。各项达标。（信息未知：Issue 模板）"
+        },
+        "d4": {
+          "score": 29,
+          "grade": "不足",
+          "checks": {
+            "有 PR 活动": false,
+            "合并率≥90%": false,
+            "无积压 PR": true,
+            "PR 模板": null,
+            "近30天有合并": false
+          },
+          "conclusion": "得分 29/100（不足）。不足：有 PR 活动、合并率≥90%、近30天有合并。（信息未知：PR 模板）"
+        },
+        "d5": {
+          "score": 0,
+          "grade": "不足",
+          "checks": {
+            "工作流存在": false,
+            "CI/测试/lint": false,
+            "release/publish": false,
+            "Dependabot": null
+          },
+          "conclusion": "得分 0/100（不足）。不足：工作流存在、CI/测试/lint、release/publish。（信息未知：Dependabot）"
+        },
+        "d6": {
+          "score": 0,
+          "grade": "不足",
+          "checks": {
+            "分支保护": null,
+            "Release/Tag": false,
+            "SemVer 标签": false,
+            "CHANGELOG": null
+          },
+          "conclusion": "得分 0/100（不足）。不足：Release/Tag、SemVer 标签。（信息未知：分支保护、CHANGELOG）"
+        },
+        "d7": {
+          "score": 0,
+          "grade": "不足",
+          "checks": {
+            "README": null,
+            "CONTRIBUTING.md": null,
+            "SECURITY.md": null,
+            "CODE_OF_CONDUCT": null,
+            "Issue 模板": null,
+            "PR 模板": null,
+            "Discussions": false
+          },
+          "conclusion": "得分 0/100（不足）。不足：Discussions。（信息未知：README、CONTRIBUTING.md、SECURITY.md、CODE_OF_CONDUCT、Issue 模板、PR 模板）"
+        },
+        "d8": {
+          "score": 0,
+          "grade": "不足",
+          "checks": {
+            "存在 LICENSE": false,
+            "License 可识别": false,
+            "非 GPL": false
+          },
+          "conclusion": "得分 0/100（不足）。不足：存在 LICENSE、License 可识别、非 GPL。"
+        },
+        "d9": {
+          "score": 20,
+          "grade": "不足",
+          "checks": {
+            "近30天合并 PR": false,
+            "关闭率≥70%": true,
+            "有 CI": false,
+            "有 Stars": false,
+            "社区文件≥2": false
+          },
+          "conclusion": "得分 20/100（不足）。不足：近30天合并 PR、有 CI、有 Stars、社区文件≥2。"
+        }
+      }
+    },
+    {
       "repo": "huaweicloud/agentarts-sdk-js",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 2,
+      "open_issues": 3,
       "open_prs": 0,
       "total": 22.5,
       "grade": "不足",
@@ -16783,124 +16901,6 @@
       }
     },
     {
-      "repo": "huaweicloud/agentarts-adapter-js",
-      "platform": "gitcode",
-      "stars": 0,
-      "open_issues": 2,
-      "open_prs": 0,
-      "total": 17.5,
-      "grade": "不足",
-      "dims": {
-        "d1": {
-          "score": 52,
-          "grade": "一般",
-          "checks": {
-            "仓库描述": true,
-            "Topics≥3": false,
-            "README": null,
-            "非僵尸仓库": true,
-            "LICENSE": false
-          },
-          "conclusion": "得分 52/100（一般）。不足：Topics≥3、LICENSE。（信息未知：README）"
-        },
-        "d2": {
-          "score": 18,
-          "grade": "不足",
-          "checks": {
-            "CI 工作流": false,
-            "Dependabot": null,
-            "安全扫描(CodeQL)": false,
-            "贡献者≥2": null,
-            "主语言标识": true,
-            "SECURITY.md": null
-          },
-          "conclusion": "得分 18/100（不足）。不足：CI 工作流、安全扫描(CodeQL)。（信息未知：Dependabot、贡献者≥2、SECURITY.md）"
-        },
-        "d3": {
-          "score": 62,
-          "grade": "良好",
-          "checks": {
-            "有 Issue": true,
-            "关闭率≥70%": false,
-            "无僵尸 Issue": true,
-            "标签体系": true,
-            "Issue 模板": null
-          },
-          "conclusion": "得分 62/100（良好）。不足：关闭率≥70%。（信息未知：Issue 模板）"
-        },
-        "d4": {
-          "score": 29,
-          "grade": "不足",
-          "checks": {
-            "有 PR 活动": false,
-            "合并率≥90%": false,
-            "无积压 PR": true,
-            "PR 模板": null,
-            "近30天有合并": false
-          },
-          "conclusion": "得分 29/100（不足）。不足：有 PR 活动、合并率≥90%、近30天有合并。（信息未知：PR 模板）"
-        },
-        "d5": {
-          "score": 0,
-          "grade": "不足",
-          "checks": {
-            "工作流存在": false,
-            "CI/测试/lint": false,
-            "release/publish": false,
-            "Dependabot": null
-          },
-          "conclusion": "得分 0/100（不足）。不足：工作流存在、CI/测试/lint、release/publish。（信息未知：Dependabot）"
-        },
-        "d6": {
-          "score": 0,
-          "grade": "不足",
-          "checks": {
-            "分支保护": null,
-            "Release/Tag": false,
-            "SemVer 标签": false,
-            "CHANGELOG": null
-          },
-          "conclusion": "得分 0/100（不足）。不足：Release/Tag、SemVer 标签。（信息未知：分支保护、CHANGELOG）"
-        },
-        "d7": {
-          "score": 0,
-          "grade": "不足",
-          "checks": {
-            "README": null,
-            "CONTRIBUTING.md": null,
-            "SECURITY.md": null,
-            "CODE_OF_CONDUCT": null,
-            "Issue 模板": null,
-            "PR 模板": null,
-            "Discussions": false
-          },
-          "conclusion": "得分 0/100（不足）。不足：Discussions。（信息未知：README、CONTRIBUTING.md、SECURITY.md、CODE_OF_CONDUCT、Issue 模板、PR 模板）"
-        },
-        "d8": {
-          "score": 0,
-          "grade": "不足",
-          "checks": {
-            "存在 LICENSE": false,
-            "License 可识别": false,
-            "非 GPL": false
-          },
-          "conclusion": "得分 0/100（不足）。不足：存在 LICENSE、License 可识别、非 GPL。"
-        },
-        "d9": {
-          "score": 0,
-          "grade": "不足",
-          "checks": {
-            "近30天合并 PR": false,
-            "关闭率≥70%": false,
-            "有 CI": false,
-            "有 Stars": false,
-            "社区文件≥2": false
-          },
-          "conclusion": "得分 0/100（不足）。不足：近30天合并 PR、关闭率≥70%、有 CI、有 Stars、社区文件≥2。"
-        }
-      }
-    },
-    {
       "repo": "huaweicloud/agentarts-instrumentation-python",
       "platform": "gitcode",
       "stars": 0,
@@ -17258,7 +17258,7 @@
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 168,
+      "open_issues": 166,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -19618,7 +19618,7 @@
       "repo": "huaweicloud/devspace-devbridge",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 25,
+      "open_issues": 23,
       "open_prs": 0,
       "total": 14.3,
       "grade": "不足",
@@ -31583,9 +31583,9 @@
       "title": "Issue 标签体系缺失",
       "count": 166,
       "items": [
+        "huaweicloud/cloudrobo-sdk-client",
         "huaweicloud/huaweicloud-cli",
         "huaweicloud/c2far_forecasting",
-        "huaweicloud/cloudrobo-sdk-client",
         "huaweicloud/.github",
         "huaweicloud/huaweicloud-iot-edge-sdk-csharp",
         "huaweicloud/huaweicloud-iot-edge-sdk-go",
@@ -32104,9 +32104,9 @@
       "title": "零 Issue 仓库",
       "count": 165,
       "items": [
+        "huaweicloud/cloudrobo-sdk-client",
         "huaweicloud/huaweicloud-cli",
         "huaweicloud/c2far_forecasting",
-        "huaweicloud/cloudrobo-sdk-client",
         "huaweicloud/huaweicloud-iot-edge-sdk-csharp",
         "huaweicloud/huaweicloud-iot-edge-sdk-go",
         "huaweicloud/huaweicloud-iot-edge-sdk-java",
@@ -32274,7 +32274,7 @@
     }
   ],
   "gap": {
-    "generated_at": "2026-12-23T06:58:35.010047+00:00",
+    "generated_at": "2026-12-24T07:11:51.673415+00:00",
     "rows": [
       {
         "name": "许可证",
@@ -32390,9 +32390,9 @@
       ]
     },
     "d3": {
-      "score": 46.2,
+      "score": 46.5,
       "grade": "一般",
-      "text": "均分 46.2/100，等级：一般。短板：无标签体系（166/255 缺失，65%）、无 Issue 模板（36/56 缺失，64%）、关闭率 < 70%（27/90 缺失，30%）",
+      "text": "均分 46.5/100，等级：一般。短板：无标签体系（166/255 缺失，65%）、无 Issue 模板（36/56 缺失，64%）、关闭率 < 70%（25/90 缺失，28%）",
       "facts": [
         {
           "label": "无标签体系",
@@ -32406,7 +32406,7 @@
         },
         {
           "label": "关闭率 < 70%",
-          "missing": 27,
+          "missing": 25,
           "known": 90
         }
       ]
@@ -32522,9 +32522,9 @@
       ]
     },
     "d9": {
-      "score": 20.9,
+      "score": 21.0,
       "grade": "不足",
-      "text": "均分 20.9/100，等级：不足。短板：近 30 天无合并 PR（241/255 缺失，95%）、社区文件 < 2（234/255 缺失，92%）、无 CI（202/255 缺失，79%）",
+      "text": "均分 21.0/100，等级：不足。短板：近 30 天无合并 PR（241/255 缺失，95%）、社区文件 < 2（234/255 缺失，92%）、无 CI（202/255 缺失，79%）",
       "facts": [
         {
           "label": "近 30 天无合并 PR",
@@ -32590,9 +32590,9 @@
       ]
     },
     "d3": {
-      "score": 50.4,
+      "score": 50.6,
       "grade": "一般",
-      "text": "均分 50.4/100，等级：一般。短板：无标签体系（92/155 缺失，59%）、无 Issue 模板（36/56 缺失，64%）、关闭率 < 70%（15/64 缺失，23%）",
+      "text": "均分 50.6/100，等级：一般。短板：无标签体系（92/155 缺失，59%）、无 Issue 模板（36/56 缺失，64%）、关闭率 < 70%（14/64 缺失，22%）",
       "facts": [
         {
           "label": "无标签体系",
@@ -32606,7 +32606,7 @@
         },
         {
           "label": "关闭率 < 70%",
-          "missing": 15,
+          "missing": 14,
           "known": 64
         }
       ]
@@ -32722,9 +32722,9 @@
       ]
     },
     "d9": {
-      "score": 32.5,
+      "score": 32.6,
       "grade": "不足",
-      "text": "均分 32.5/100，等级：不足。短板：近 30 天无合并 PR（141/155 缺失，91%）、社区文件 < 2（134/155 缺失，86%）、无 CI（102/155 缺失，66%）",
+      "text": "均分 32.6/100，等级：不足。短板：近 30 天无合并 PR（141/155 缺失，91%）、社区文件 < 2（134/155 缺失，86%）、无 CI（102/155 缺失，66%）",
       "facts": [
         {
           "label": "近 30 天无合并 PR",
