@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:04:34.710809+00:00",
+  "generated_at": "2026-12-27T06:56:53.022694+00:00",
   "dims": [
     {
       "id": "d1",
@@ -384,8 +384,8 @@
       "repo": "huaweicloud/agentarts-sdk-js",
       "platform": "github",
       "stars": 1,
-      "open_issues": 2,
-      "open_prs": 3,
+      "open_issues": 3,
+      "open_prs": 5,
       "total": 92.4,
       "grade": "优秀",
       "dims": {
@@ -620,8 +620,8 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "github",
       "stars": 0,
-      "open_issues": 3,
-      "open_prs": 1,
+      "open_issues": 4,
+      "open_prs": 0,
       "total": 87.0,
       "grade": "优秀",
       "dims": {
@@ -1211,7 +1211,7 @@
       "platform": "github",
       "stars": 3,
       "open_issues": 0,
-      "open_prs": 12,
+      "open_prs": 13,
       "total": 77.5,
       "grade": "良好",
       "dims": {
@@ -1447,7 +1447,7 @@
       "platform": "github",
       "stars": 0,
       "open_issues": 0,
-      "open_prs": 5,
+      "open_prs": 4,
       "total": 76.9,
       "grade": "良好",
       "dims": {
@@ -1801,7 +1801,7 @@
       "platform": "github",
       "stars": 18,
       "open_issues": 0,
-      "open_prs": 2,
+      "open_prs": 3,
       "total": 67.6,
       "grade": "良好",
       "dims": {
@@ -2863,7 +2863,7 @@
       "platform": "github",
       "stars": 23,
       "open_issues": 13,
-      "open_prs": 9,
+      "open_prs": 10,
       "total": 62.5,
       "grade": "良好",
       "dims": {
@@ -4279,7 +4279,7 @@
       "platform": "github",
       "stars": 86,
       "open_issues": 0,
-      "open_prs": 1,
+      "open_prs": 2,
       "total": 53.7,
       "grade": "一般",
       "dims": {
@@ -7227,7 +7227,7 @@
     {
       "repo": "huaweicloud/devcloud-go",
       "platform": "github",
-      "stars": 12,
+      "stars": 11,
       "open_issues": 0,
       "open_prs": 0,
       "total": 45.4,
@@ -14780,7 +14780,7 @@
       "repo": "huaweicloud/agentarts-sdk-js",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 2,
+      "open_issues": 3,
       "open_prs": 0,
       "total": 22.5,
       "grade": "不足",
@@ -16786,7 +16786,7 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 3,
+      "open_issues": 4,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -30611,6 +30611,7 @@
       "title": "仓库缺少 SECURITY.md 安全策略",
       "count": 237,
       "items": [
+        "huaweicloud/devcloud-go",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-skills",
@@ -30682,7 +30683,6 @@
         "huaweicloud/huaweicloud-fpga",
         "huaweicloud/huaweicloud-dis-kafka-adapter",
         "huaweicloud/huaweicloud-sdk-python-dis",
-        "huaweicloud/devcloud-go",
         "huaweicloud/provider-huaweicloud",
         "huaweicloud/huaweicloud-tool-aad-toa",
         "huaweicloud/huaweicloud-sdk-image",
@@ -30856,6 +30856,7 @@
       "title": "仓库未开启分支保护",
       "count": 226,
       "items": [
+        "huaweicloud/devcloud-go",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-skills",
@@ -30922,7 +30923,6 @@
         "huaweicloud/huaweicloud-fpga",
         "huaweicloud/huaweicloud-dis-kafka-adapter",
         "huaweicloud/huaweicloud-sdk-python-dis",
-        "huaweicloud/devcloud-go",
         "huaweicloud/provider-huaweicloud",
         "huaweicloud/huaweicloud-tool-aad-toa",
         "huaweicloud/swr-multiplatform-build-action",
@@ -31090,6 +31090,7 @@
       "title": "缺少 CONTRIBUTING.md 贡献指南",
       "count": 237,
       "items": [
+        "huaweicloud/devcloud-go",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-skills",
@@ -31162,7 +31163,6 @@
         "huaweicloud/huaweicloud-fpga",
         "huaweicloud/huaweicloud-dis-kafka-adapter",
         "huaweicloud/huaweicloud-sdk-python-dis",
-        "huaweicloud/devcloud-go",
         "huaweicloud/provider-huaweicloud",
         "huaweicloud/huaweicloud-tool-aad-toa",
         "huaweicloud/huaweicloud-sdk-image",
@@ -31335,6 +31335,7 @@
       "title": "缺少 CODE_OF_CONDUCT.md 行为准则",
       "count": 240,
       "items": [
+        "huaweicloud/devcloud-go",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/devspace-devbridge",
         "huaweicloud/huaweicloud-skills",
@@ -31410,7 +31411,6 @@
         "huaweicloud/huaweicloud-fpga",
         "huaweicloud/huaweicloud-dis-kafka-adapter",
         "huaweicloud/huaweicloud-sdk-python-dis",
-        "huaweicloud/devcloud-go",
         "huaweicloud/huaweicloud-tool-aad-toa",
         "huaweicloud/huaweicloud-sdk-image",
         "huaweicloud/swr-multiplatform-build-action",
@@ -31583,6 +31583,7 @@
       "title": "Issue 标签体系缺失",
       "count": 166,
       "items": [
+        "huaweicloud/devcloud-go",
         "huaweicloud/cloudrobo-sdk-client",
         "huaweicloud/huaweicloud-cli",
         "huaweicloud/c2far_forecasting",
@@ -31619,7 +31620,6 @@
         "huaweicloud/devspace-aishell",
         "huaweicloud/huaweicloud-sample-rms-sync-resources-golang",
         "huaweicloud/huaweicloud-fpga",
-        "huaweicloud/devcloud-go",
         "huaweicloud/huaweicloud-sdk-image",
         "huaweicloud/swr-multiplatform-build-action",
         "huaweicloud/auth-action",
@@ -31757,6 +31757,7 @@
       "title": "仓库没有 CI/CD 工作流",
       "count": 202,
       "items": [
+        "huaweicloud/devcloud-go",
         "huaweicloud/ModelArts-Lab",
         "huaweicloud/huaweicloud-skills",
         "huaweicloud/huaweicloud-sdk-cpp-v3",
@@ -31805,7 +31806,6 @@
         "huaweicloud/huaweicloud-fpga",
         "huaweicloud/huaweicloud-dis-kafka-adapter",
         "huaweicloud/huaweicloud-sdk-python-dis",
-        "huaweicloud/devcloud-go",
         "huaweicloud/huaweicloud-tool-aad-toa",
         "huaweicloud/huaweicloud-sdk-image",
         "huaweicloud/auth-action",
@@ -32104,6 +32104,7 @@
       "title": "零 Issue 仓库",
       "count": 165,
       "items": [
+        "huaweicloud/devcloud-go",
         "huaweicloud/cloudrobo-sdk-client",
         "huaweicloud/huaweicloud-cli",
         "huaweicloud/c2far_forecasting",
@@ -32139,7 +32140,6 @@
         "huaweicloud/devspace-aishell",
         "huaweicloud/huaweicloud-sample-rms-sync-resources-golang",
         "huaweicloud/huaweicloud-fpga",
-        "huaweicloud/devcloud-go",
         "huaweicloud/huaweicloud-sdk-image",
         "huaweicloud/swr-multiplatform-build-action",
         "huaweicloud/auth-action",
@@ -32274,7 +32274,7 @@
     }
   ],
   "gap": {
-    "generated_at": "2026-12-26T07:04:34.710809+00:00",
+    "generated_at": "2026-12-27T06:56:53.022694+00:00",
     "rows": [
       {
         "name": "许可证",
