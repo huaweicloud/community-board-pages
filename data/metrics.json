@@ -1,66 +1,66 @@
 {
-  "generated_at": "2026-12-29T07:58:52.584434+00:00",
+  "generated_at": "2026-12-30T07:45:02.010802+00:00",
   "global": {
     "total": 1700,
-    "open": 715,
-    "closed": 985,
+    "open": 690,
+    "closed": 1010,
     "repos_with_issues": 69,
     "needs_triage": 0,
-    "unassigned": 192,
-    "sla_breach": 710,
+    "unassigned": 184,
+    "sla_breach": 682,
     "sla_warning": 1,
     "good_first": 0,
     "help_wanted": 0,
-    "created_7d": 34,
-    "closed_7d": 60,
-    "created_30d": 111,
-    "closed_30d": 144,
-    "median_age_days": 224.2,
+    "created_7d": 35,
+    "closed_7d": 87,
+    "created_30d": 106,
+    "closed_30d": 172,
+    "median_age_days": 225.2,
     "by_type": {
       "bug": 609,
-      "feature": 218,
+      "feature": 217,
       "documentation": 62,
       "question": 44,
-      "other": 767
+      "other": 768
     },
     "by_priority": {
-      "critical": 43,
-      "high": 69,
-      "medium": 144,
+      "critical": 25,
+      "high": 64,
+      "medium": 141,
       "low": 33,
-      "unknown": 426
+      "unknown": 427
     }
   },
   "by_platform": {
     "github": {
       "total": 1174,
-      "open": 213,
-      "closed": 961,
+      "open": 188,
+      "closed": 986,
       "repos_with_issues": 66,
       "needs_triage": 0,
-      "unassigned": 112,
-      "sla_breach": 208,
+      "unassigned": 104,
+      "sla_breach": 180,
       "sla_warning": 1,
       "good_first": 0,
       "help_wanted": 0,
-      "created_7d": 34,
-      "closed_7d": 60,
-      "created_30d": 99,
-      "closed_30d": 144,
-      "median_age_days": 73.4,
+      "created_7d": 35,
+      "closed_7d": 87,
+      "created_30d": 101,
+      "closed_30d": 172,
+      "median_age_days": 70.4,
       "by_type": {
         "bug": 591,
-        "feature": 184,
+        "feature": 183,
         "documentation": 52,
         "question": 40,
-        "other": 307
+        "other": 308
       },
       "by_priority": {
-        "critical": 43,
-        "high": 66,
-        "medium": 75,
+        "critical": 25,
+        "high": 61,
+        "medium": 72,
         "low": 27,
-        "unknown": 2
+        "unknown": 3
       }
     },
     "gitcode": {
@@ -76,9 +76,9 @@
       "help_wanted": 0,
       "created_7d": 0,
       "closed_7d": 0,
-      "created_30d": 12,
+      "created_30d": 5,
       "closed_30d": 0,
-      "median_age_days": 225.2,
+      "median_age_days": 226.2,
       "by_type": {
         "bug": 18,
         "feature": 34,
