@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:47:42.059744+00:00",
+  "generated_at": "2027-01-01T07:58:38.155868+00:00",
   "dims": [
     {
       "id": "d1",
@@ -384,8 +384,8 @@
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "github",
       "stars": 73,
-      "open_issues": 114,
-      "open_prs": 24,
+      "open_issues": 106,
+      "open_prs": 27,
       "total": 92.0,
       "grade": "优秀",
       "dims": {
@@ -620,8 +620,8 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "github",
       "stars": 0,
-      "open_issues": 4,
-      "open_prs": 4,
+      "open_issues": 5,
+      "open_prs": 5,
       "total": 87.0,
       "grade": "优秀",
       "dims": {
@@ -1565,7 +1565,7 @@
       "platform": "github",
       "stars": 274,
       "open_issues": 23,
-      "open_prs": 13,
+      "open_prs": 14,
       "total": 74.9,
       "grade": "良好",
       "dims": {
@@ -5695,7 +5695,7 @@
       "platform": "github",
       "stars": 25,
       "open_issues": 0,
-      "open_prs": 29,
+      "open_prs": 30,
       "total": 48.7,
       "grade": "一般",
       "dims": {
@@ -14780,7 +14780,7 @@
       "repo": "huaweicloud/huaweicloud-devkit",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 114,
+      "open_issues": 106,
       "open_prs": 0,
       "total": 22.5,
       "grade": "不足",
@@ -16904,7 +16904,7 @@
       "repo": "huaweicloud/agentarts-adapter-js",
       "platform": "gitcode",
       "stars": 0,
-      "open_issues": 4,
+      "open_issues": 5,
       "open_prs": 0,
       "total": 17.5,
       "grade": "不足",
@@ -32273,7 +32273,7 @@
     }
   ],
   "gap": {
-    "generated_at": "2026-12-31T07:47:42.059744+00:00",
+    "generated_at": "2027-01-01T07:58:38.155868+00:00",
     "rows": [
       {
         "name": "许可证",
